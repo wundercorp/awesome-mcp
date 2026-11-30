@@ -1,0 +1,17 @@
+{
+  "slug": "kiodo",
+  "name": "Kiodo",
+  "category": "data",
+  "description": "Hosted MCP server that exposes company and people enrichment tools to GTM agents. It uses workspace credentials, and enrichment lookups require an active paid plan; enriched contacts are candidates and do not prove who visited a website.",
+  "homepage_url": "https://kiodo.dev/docs",
+  "package_url": "https://app.kiodo.dev/api/intent/mcp",
+  "transports": ["streamable-http"],
+  "license": "Proprietary; hosted service",
+  "provider": {
+    "name": "Kiodo",
+    "url": "https://kiodo.dev"
+  },
+  "deployment": "hosted",
+  "auth_method": "api-key",
+  "status": "active"
+}
