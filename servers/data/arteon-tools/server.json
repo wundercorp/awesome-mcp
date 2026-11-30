@@ -1,0 +1,29 @@
+{
+  "slug": "arteon-tools",
+  "name": "Arteon Tools",
+  "category": "data",
+  "description": "Free read-only Streamable HTTP MCP with no account or API key: converts about 1,200 units, counts words and characters in 18 languages, scores readability, checks WCAG 2.2 contrast and converts colors between 37 formats.",
+  "homepage_url": "https://arteontools.com",
+  "repository_url": "https://github.com/OskarWiktor/arteontools",
+  "documentation_url": "https://arteontools.com/ai-assistants",
+  "remote_endpoint_url": "https://arteontools.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "convert_units",
+    "list_units",
+    "count_text",
+    "check_readability",
+    "check_contrast",
+    "convert_color",
+    "convert_roman_numerals",
+    "search_tools"
+  ],
+  "license": "Proprietary (free hosted service)",
+  "provider": {
+    "name": "Arteon",
+    "url": "https://arteontools.com"
+  },
+  "status": "active"
+}
