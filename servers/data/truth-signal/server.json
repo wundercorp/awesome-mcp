@@ -1,0 +1,18 @@
+{
+  "slug": "truth-signal",
+  "name": "Truth Signal",
+  "category": "data",
+  "description": "Is a business legitimate? From its website address: a truth score and the public evidence behind it (company register, review sites, domain history, email security, breaches, social profiles), each fact with its date and source.",
+  "homepage_url": "https://truthsignal.com/mcp",
+  "package_url": "https://truthsignal.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": ["check_business", "fetch", "read_part", "search"],
+  "license": "Proprietary; hosted service",
+  "provider": {
+    "name": "Truth Signal",
+    "url": "https://truthsignal.com"
+  },
+  "status": "active"
+}
