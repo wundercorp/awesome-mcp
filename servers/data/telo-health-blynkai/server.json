@@ -1,0 +1,16 @@
+{
+  "slug": "telo-health-blynkai",
+  "name": "Telo Health by BlynkAI",
+  "category": "data",
+  "description": "Hosted read-only MCP connector for selected Apple Health data synced through the Telo iPhone app, including sleep, HRV, workouts, and readiness records. Requires user authorization via OAuth.",
+  "homepage_url": "https://telo.blynkai.app/apple-health-mcp/",
+  "package_url": "https://api.incubator.blynkai.app/v1/health/mcp",
+  "transports": ["streamable-http"],
+  "tools": [],
+  "license": "Proprietary (hosted service; private source)",
+  "provider": {
+    "name": "BlynkAI",
+    "url": "https://telo.blynkai.app/"
+  },
+  "status": "active"
+}
