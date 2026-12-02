@@ -1,0 +1,19 @@
+{
+  "slug": "revenue-scout",
+  "name": "Revenue Scout",
+  "category": "data",
+  "description": "Hosted OAuth MCP server for reviewing sales leads from public social media posts. Authorized users can see why a lead fits, check the source conversation, and prepare replies for manual posting.",
+  "homepage_url": "https://revenuescout.ai/product/agents",
+  "repository_url": "https://github.com/akii-technologies/revenue-scout-plugins",
+  "package_url": "https://revenuescout.ai/api/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [],
+  "license": "Proprietary; hosted service",
+  "provider": {
+    "name": "Revenue Scout",
+    "url": "https://revenuescout.ai/"
+  },
+  "status": "active"
+}
