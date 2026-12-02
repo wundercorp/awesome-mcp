@@ -1,0 +1,19 @@
+{
+  "slug": "rivalead",
+  "name": "Rivalead",
+  "category": "data",
+  "description": "Track competitor pricing and product changes, compare positioning, and prepare sales battlecards using a Rivalead workspace token.",
+  "homepage_url": "https://rivalead.com/integrations/mcp-server",
+  "repository_url": "https://github.com/imiraoui/rivalead-mcp",
+  "package_url": "https://rivalead.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [],
+  "license": "Proprietary hosted service",
+  "provider": {
+    "name": "Rivalead",
+    "url": "https://rivalead.com"
+  },
+  "status": "active"
+}
