@@ -1,0 +1,17 @@
+{
+  "slug": "improvado-mcp",
+  "name": "Improvado MCP",
+  "category": "data",
+  "description": "Query ad platform, GA4 and other marketing data connected to an Improvado workspace, for example to compare spend or ROAS across channels; hosted server with OAuth sign-in that needs an Improvado account.",
+  "homepage_url": "https://improvado.io/docs-section-topic/improvado-mcp",
+  "repository_url": "https://github.com/tekliner/improvado-mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "license": "Proprietary",
+  "provider": {
+    "name": "Improvado",
+    "url": "https://improvado.io"
+  },
+  "status": "active"
+}
