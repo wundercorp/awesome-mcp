@@ -1,0 +1,18 @@
+{
+  "slug": "eventtia",
+  "name": "Eventtia",
+  "category": "data",
+  "description": "Eventtia's official hosted MCP server. Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant: 51 tools (26 read, 22 write, 3 delete). Streamable HTTP at https://connect-mcp.eventtia.com/mcp with OAuth 2.1 (PKCE, dynamic client registration); users sign in with their own Eventtia account and their Eventtia role permissions apply. Listed in the official MCP Registry as com.eventtia/connect.",
+  "homepage_url": "https://www.eventtia.com/mcp-server/",
+  "repository_url": "https://github.com/Eventtia/connect-mcp-server",
+  "endpoint_url": "https://connect-mcp.eventtia.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "license": "MIT (documentation); hosted service under Eventtia terms",
+  "provider": {
+    "name": "Eventtia",
+    "url": "https://www.eventtia.com/"
+  },
+  "status": "active"
+}
