@@ -1,0 +1,52 @@
+{
+  "slug": "truckerfetch-mcp",
+  "name": "TruckerFetch MCP",
+  "category": "data",
+  "description": "Research U.S. motor carrier profiles, operating authority, and insurance filings using source-dated FMCSA observations. Hosted Streamable HTTP uses OAuth with registered clients. The MIT-licensed local stdio bridge uses a scoped REST key. Both require active TruckerFetch Pro access.",
+  "homepage_url": "https://truckerfetch.com/",
+  "repository_url": "https://github.com/truckerfetch/truckerfetch-mcp",
+  "transports": [
+    "streamable-http",
+    "stdio"
+  ],
+  "tools": [
+    "get_latest_edition",
+    "list_editions",
+    "search_carriers",
+    "search_edition",
+    "get_carrier",
+    "list_changes",
+    "list_authorities",
+    "list_insurance_filings",
+    "search_renewals",
+    "get_evidence",
+    "list_watchlists",
+    "get_watchlist",
+    "list_authority_watch_targets",
+    "add_authority_watch_target",
+    "remove_authority_watch_target",
+    "update_watch_rules",
+    "list_watch_events",
+    "create_watchlist",
+    "add_watch_target",
+    "request_export",
+    "unlock_edition",
+    "get_export"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "capability_tags": [
+    "api-access",
+    "research"
+  ],
+  "risk_capabilities": [
+    "external-network-access",
+    "production-write"
+  ],
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "provider": {
+    "name": "TruckerFetch",
+    "url": "https://truckerfetch.com/"
+  }
+}
