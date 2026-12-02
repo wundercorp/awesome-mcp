@@ -1,0 +1,18 @@
+{
+  "slug": "sandscale",
+  "name": "Sandscale",
+  "category": "developer-tools",
+  "description": "Hosted remote MCP. Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.",
+  "homepage_url": "https://mcp.sandscale.dev/mcp",
+  "documentation_url": "https://sandscale.dev/docs/guides/connect-claude-chatgpt",
+  "remote_endpoint_url": "https://mcp.sandscale.dev/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "license": "Proprietary (hosted service; private source)",
+  "provider": {
+    "name": "Sandscale, Inc.",
+    "url": "https://sandscale.dev"
+  },
+  "status": "active"
+}
