@@ -1,0 +1,31 @@
+{
+  "slug": "graviola",
+  "name": "Graviola",
+  "category": "data",
+  "description": "Hosted Streamable HTTP MCP for recruiting and B2B prospecting that searches professional profiles, builds candidate or prospect shortlists, returns available contact data, and supports permission-controlled email outreach through OAuth or API-key access.",
+  "homepage_url": "https://graviola.dev/?utm_source=awesome-mcp-wundercorp&utm_medium=referral&utm_campaign=organic-discovery",
+  "repository_url": "https://github.com/heuv-technologies/graviola",
+  "package_url": "https://mcp.graviola.dev/api/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "license": "Proprietary (hosted service)",
+  "provider": {
+    "name": "Heuv Technologies",
+    "url": "https://heuv.dev"
+  },
+  "status": "active",
+  "capability_tags": [
+    "api-access",
+    "email",
+    "research",
+    "workflow"
+  ],
+  "risk_capabilities": [
+    "external-network-access",
+    "message-send",
+    "production-write"
+  ],
+  "deployment": "hosted",
+  "auth_method": "oauth"
+}
