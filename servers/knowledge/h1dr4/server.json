@@ -1,0 +1,39 @@
+{
+  "slug": "h1dr4",
+  "name": "H1DR4",
+  "category": "knowledge",
+  "description": "Search public investigation reports and read linked evidence and timelines, or compare samples of published street-incident records by area. Public case reads need no account. Publishing and funding workflows are gated, and advanced research uses prepaid credits.",
+  "homepage_url": "https://h1dr4.dev/",
+  "repository_url": "https://github.com/nativ3ai/H1DR4",
+  "documentation_url": "https://h1dr4.dev/docs.md",
+  "endpoint_url": "https://h1dr4.dev/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "h1dr4_list_cases",
+    "h1dr4_get_case",
+    "h1dr4_compare_areas"
+  ],
+  "license": "Proprietary",
+  "provider": {
+    "name": "H1DR4",
+    "url": "https://h1dr4.dev/"
+  },
+  "status": "active",
+  "capability_tags": [
+    "knowledge-search",
+    "research",
+    "api-access",
+    "payments"
+  ],
+  "risk_capabilities": [
+    "external-network-access",
+    "production-write",
+    "financial-transactions",
+    "message-send"
+  ],
+  "deployment": "hosted",
+  "auth_method": "other",
+  "telemetry_opt_in": false
+}
