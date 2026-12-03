@@ -1,0 +1,17 @@
+{
+  "slug": "pravo-code",
+  "name": "Pravo-code (Право-код)",
+  "category": "knowledge",
+  "description": "Search Russian statutes, Supreme Court guidance and court decisions in Russian, with links to sources. Connect via OAuth or a bearer API key.",
+  "homepage_url": "https://pravo-code.ru/mcp/connect/",
+  "package_url": "https://pravo-code.ru/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "license": "Proprietary (hosted service)",
+  "provider": {
+    "name": "Pravo-code",
+    "url": "https://pravo-code.ru/"
+  },
+  "status": "active"
+}
