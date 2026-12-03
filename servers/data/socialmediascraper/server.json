@@ -1,0 +1,64 @@
+{
+  "slug": "socialmediascraper",
+  "name": "SocialMediaScraper MCP",
+  "category": "data",
+  "description": "MIT Python stdio adapter for social-data API discovery and request planning. Four tools expose a dated 197-operation catalog (2026-11-23.2), schema inspection, unsent request previews and explicitly enabled paid execution. Install from pinned Git source with Python >=3.11 and uv; no PyPI publication is claimed. Offline catalog/preview tools need no provider key. Live data requires the user's own API key and prepaid balance; paid execution defaults false and process budget defaults USD 0. Estimates are not current price quotes or an account billing cap. The separate 20 MIT task Skills are instructions, not 20 servers. See official docs/pricing for current API access.",
+  "homepage_url": "https://socialmediascraper.org/",
+  "repository_url": "https://github.com/aistudio12/socialmediascraper-mcp",
+  "package_url": "",
+  "transports": [
+    "stdio"
+  ],
+  "tools": [
+    "list_operations",
+    "describe_operation",
+    "preview_request",
+    "execute_request"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "SocialMediaScraper",
+    "url": "https://socialmediascraper.org/"
+  },
+  "status": "active",
+  "capability_tags": [
+    "api-access",
+    "research",
+    "documentation"
+  ],
+  "risk_capabilities": [
+    "external-network-access",
+    "credential-access"
+  ],
+  "deployment": "local",
+  "auth_method": "api-key",
+  "documentation_url": "https://socialmediascraper.org/docs/",
+  "pricing_url": "https://socialmediascraper.org/pricing/",
+  "source_revision": "724ae6103d7f12b5212e3e60ad5399f2b64fd36e",
+  "installation": {
+    "prerequisites": [
+      "Python >=3.11",
+      "uv"
+    ],
+    "mcpServers": {
+      "socialmediascraper": {
+        "command": "uvx",
+        "args": [
+          "--from",
+          "git+https://github.com/aistudio12/socialmediascraper-mcp.git@724ae6103d7f12b5212e3e60ad5399f2b64fd36e",
+          "socialmediascraper-mcp"
+        ],
+        "env": {
+          "SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS": "false",
+          "SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD": "0"
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Only this local stdio adapter is proposed; hosted OAuth/HTTP service is not tested by this submission.",
+    "No new client installation, model call, live provider request or paid data retrieval was performed for this directory submission.",
+    "Synthetic preview input is unsent; preview output is a request plan, not retrieved social-media data.",
+    "Explicitly enabling execute_request can consume prepaid balance; users must authorize the operation and actual provider fees."
+  ]
+}
