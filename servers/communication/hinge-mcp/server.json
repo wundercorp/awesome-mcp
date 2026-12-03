@@ -1,0 +1,24 @@
+{
+  "slug": "hinge-mcp",
+  "name": "Hinge MCP",
+  "category": "communication",
+  "description": "Review Hinge profile prompts, inspect your own matches and chats, and draft replies in your writing style through a local MCP client.",
+  "homepage_url": "https://f0rr0.github.io/hinge-mcp/",
+  "repository_url": "https://github.com/f0rr0/hinge-mcp",
+  "package_url": "https://www.npmjs.com/package/hinge-mcp",
+  "transports": [
+    "stdio"
+  ],
+  "tools": [
+    "list_matches",
+    "list_conversations",
+    "get_conversation_context",
+    "send_message"
+  ],
+  "license": "PolyForm-Shield-1.0.0",
+  "provider": {
+    "name": "f0rr0",
+    "url": "https://github.com/f0rr0"
+  },
+  "status": "active"
+}
