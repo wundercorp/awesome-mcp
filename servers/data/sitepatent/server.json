@@ -1,0 +1,17 @@
+{
+  "slug": "sitepatent",
+  "name": "SitePatent",
+  "category": "data",
+  "description": "Hosted, read-only MCP for the SitePatent directory of startups, tools and online products: search listings by keyword, category or pricing model, open a listing profile, find alternatives to a product, browse categories and see trending listings. No auth required.",
+  "homepage_url": "https://sitepatent.com/mcp",
+  "endpoint_url": "https://sitepatent.com/api/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "license": "Not specified (hosted service)",
+  "provider": {
+    "name": "SitePatent",
+    "url": "https://sitepatent.com/"
+  },
+  "status": "active"
+}
