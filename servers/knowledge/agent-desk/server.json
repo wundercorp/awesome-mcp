@@ -1,0 +1,26 @@
+{
+  "slug": "agent-desk",
+  "name": "Agent Desk",
+  "category": "knowledge",
+  "description": "Reference and decision-support tools for U.S. insurance lead outreach. Evaluate a proposed call or text against federal and state calling hours, consent wording and caller-supplied Do Not Call scrub results. Answers cite the rules applied.",
+  "homepage_url": "https://yellowstake.com/tools/agent-desk",
+  "repository_url": "https://github.com/yellowstake/agent-desk",
+  "package_url": "https://www.npmjs.com/package/@yellowstake/agent-desk",
+  "remote_endpoint_url": "https://yellowstake.com/mcp",
+  "transports": ["streamable-http", "stdio"],
+  "tools": [
+    "check_lead_contact",
+    "check_lead_data",
+    "check_outreach_message",
+    "state_telemarketing_rules",
+    "check_calling_window",
+    "insurance_lead_cost",
+    "lookup_phone"
+  ],
+  "license": "MIT",
+  "status": "active",
+  "capability_tags": ["compliance", "knowledge-search"],
+  "risk_capabilities": [],
+  "auth_method": "none",
+  "provider": { "name": "Yellow Stake", "url": "https://yellowstake.com" }
+}
