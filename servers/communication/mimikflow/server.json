@@ -1,0 +1,19 @@
+{
+  "slug": "mimikflow",
+  "name": "MimikFlow",
+  "category": "communication",
+  "description": "Hosted MCP server for MimikFlow, an AI SDR: see hot leads and their buying signals, follow up on LinkedIn, email and WhatsApp, see who to call first, approve replies and track booked meetings.",
+  "homepage_url": "https://mimikflow.com/features/mcp",
+  "repository_url": "https://github.com/mohamedalani/mimikflow-mcp",
+  "package_url": "",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [],
+  "license": "Proprietary",
+  "provider": {
+    "name": "MimikFlow",
+    "url": "https://mimikflow.com"
+  },
+  "status": "active"
+}
