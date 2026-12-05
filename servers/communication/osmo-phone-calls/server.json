@@ -2,9 +2,9 @@
   "slug": "osmo-phone-calls",
   "name": "OsmO Phone Calls",
   "category": "communication",
-  "description": "Places real phone calls to businesses and helplines after the user confirms, and returns the outcome, summary and transcript.",
-  "homepage_url": "https://getosmo.app/for-my-ai",
-  "repository_url": "https://github.com/Mountainheads-Private-limited/osmo-ai-plugins",
+  "description": "Makes confirmed calls to businesses and eligible personal numbers. Returns call outcomes and lets users review messages from their connected OsmO AI receptionist.",
+  "homepage_url": "https://getosmo.app/ai-calls/mcp-phone-calls-for-agents",
+  "repository_url": "https://github.com/getosmo/osmo-ai-plugins",
   "transports": [
     "streamable-http"
   ],
