@@ -1,0 +1,62 @@
+{
+  "slug": "wunderlust",
+  "name": "Wunderlust",
+  "category": "design",
+  "description": "Search hand-picked sites, skills, UI components and AI tools, with the idea worth exploring and its caveats.",
+  "homepage_url": "https://wunderlust.xyz",
+  "repository_url": "https://github.com/wunderlustxyz/wunderlust",
+  "package_url": "https://wunderlust.xyz/api/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_references",
+    "get_references",
+    "similar_references",
+    "random_references",
+    "show_references",
+    "list_facets",
+    "get_collection",
+    "get_examples",
+    "search",
+    "fetch",
+    "get_profile"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "Wunderlust",
+    "url": "https://wunderlust.xyz"
+  },
+  "status": "active"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
