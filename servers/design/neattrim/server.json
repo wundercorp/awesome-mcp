@@ -1,0 +1,59 @@
+{
+  "slug": "neattrim",
+  "name": "Neattrim",
+  "category": "design",
+  "description": "Hosted MCP server for video, audio and image tools: trim, compress, convert, subtitle, transcribe, translate, clean up recordings and cut vertical shorts. Every tool runs on Neattrim's servers.",
+  "homepage_url": "https://neattrim.com/docs/mcp",
+  "endpoint_url": "https://api.neattrim.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "license": "Proprietary",
+  "provider": {
+    "name": "Neattrim",
+    "url": "https://neattrim.com"
+  },
+  "status": "active",
+  "documentation_url": "https://neattrim.com/docs/mcp",
+  "tools": [
+    "burn_captions",
+    "cancel_job",
+    "clean_audio",
+    "clean_up_talking_video",
+    "compress_video",
+    "convert_media",
+    "convert_subtitles",
+    "create_upload",
+    "delete_file",
+    "edit_audio",
+    "edit_image",
+    "edit_video",
+    "estimate_usage",
+    "get_capabilities",
+    "get_job",
+    "list_library",
+    "make_gif",
+    "make_meme",
+    "make_notes",
+    "make_passport_photo",
+    "make_shorts",
+    "probe_media",
+    "process_podcast",
+    "reframe_video",
+    "remove_image_background",
+    "review_translation",
+    "smart_edit_video",
+    "subtitle_video",
+    "transcribe_media",
+    "translate_subtitles",
+    "trim_video"
+  ],
+  "authentication": {
+    "streamable-http": {
+      "methods": [
+        "OAuth"
+      ]
+    }
+  },
+  "requirements": "A Neattrim account; jobs use the account's monthly allowance, free accounts included. Files passed to a tool are uploaded to Neattrim's servers."
+}
