@@ -1,0 +1,42 @@
+{
+  "slug": "kunavo-mcp",
+  "name": "Kunavo MCP",
+  "category": "design",
+  "description": "Generate text, images, video, and music through Kunavo, discover model prices, poll tasks, and read per-key usage. Generation uses prepaid credits.",
+  "homepage_url": "https://github.com/cooldk/kunavo-mcp",
+  "repository_url": "https://github.com/cooldk/kunavo-mcp",
+  "package_url": "https://www.npmjs.com/package/kunavo-mcp",
+  "transports": [
+    "stdio",
+    "streamable-http"
+  ],
+  "tools": [
+    "list_models",
+    "chat",
+    "generate_image",
+    "edit_image",
+    "generate_video",
+    "generate_music",
+    "get_task",
+    "get_balance",
+    "get_usage"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "Kunavo",
+    "url": "https://kunavo.com"
+  },
+  "status": "active",
+  "auth_method": "api-key",
+  "capability_tags": [
+    "api-access",
+    "media-generation"
+  ],
+  "risk_capabilities": [
+    "external-network-access",
+    "credential-access",
+    "financial-transactions"
+  ],
+  "telemetry_opt_in": false,
+  "notes": "Maintained by Kunavo operator. Stdio reads an API key from environment and permits user-specified local image sources; HTTP uses per-request API keys and disallows local files. Generation sends prompts/media to Kunavo and spends prepaid balance. No security certification, live-client validation, or telemetry enrollment is claimed."
+}
