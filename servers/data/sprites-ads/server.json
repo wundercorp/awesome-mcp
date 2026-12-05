@@ -1,0 +1,19 @@
+{
+  "slug": "sprites-ads",
+  "name": "Sprites Ads",
+  "category": "data",
+  "description": "Hosted MCP server for reading live performance across Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO; changes are proposed as approval cards and only run after you approve them.",
+  "homepage_url": "https://www.sprites.ai",
+  "repository_url": "https://github.com/sprites-ai/ads-mcp-servers",
+  "package_url": "",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [],
+  "license": "MIT",
+  "provider": {
+    "name": "Sprites",
+    "url": "https://www.sprites.ai"
+  },
+  "status": "active"
+}
