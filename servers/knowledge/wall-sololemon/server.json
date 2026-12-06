@@ -1,0 +1,28 @@
+{
+  "slug": "wall-sololemon",
+  "name": "Wall MCP for Independent Products",
+  "category": "knowledge",
+  "description": "Search independent products and micro-SaaS, then get project details and links. Free read-only connection with no credentials.",
+  "homepage_url": "https://wall.sololemonx.com/en/mcp-guide",
+  "package_url": "https://wall.sololemonx.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_projects",
+    "get_project"
+  ],
+  "license": "Proprietary (hosted service; private source)",
+  "provider": {
+    "name": "Solo Lemon",
+    "url": "https://sololemonx.com"
+  },
+  "deployment": "hosted",
+  "auth_method": "none",
+  "capability_tags": [
+    "knowledge-search",
+    "api-access"
+  ],
+  "risk_capabilities": [],
+  "status": "active"
+}
