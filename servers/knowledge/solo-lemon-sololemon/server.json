@@ -1,0 +1,28 @@
+{
+  "slug": "solo-lemon-sololemon",
+  "name": "Solo Lemon MCP for Ukrainian Founder News",
+  "category": "knowledge",
+  "description": "Search Ukrainian founder news, guides, and the solo lemon Telegram archive. Free read-only connection with no credentials.",
+  "homepage_url": "https://sololemonx.com/en/mcp-guide",
+  "package_url": "https://sololemonx.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_publications",
+    "get_publication"
+  ],
+  "license": "Proprietary (hosted service; private source)",
+  "provider": {
+    "name": "Solo Lemon",
+    "url": "https://sololemonx.com"
+  },
+  "deployment": "hosted",
+  "auth_method": "none",
+  "capability_tags": [
+    "knowledge-search",
+    "api-access"
+  ],
+  "risk_capabilities": [],
+  "status": "active"
+}
