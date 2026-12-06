@@ -1,0 +1,26 @@
+{
+  "slug": "g-maps-crawl",
+  "name": "G Maps Crawl",
+  "category": "data",
+  "description": "Search public Google Maps business listings by keyword and location from MCP clients. The hosted Streamable HTTP endpoint uses a G Maps Crawl API workspace key. A free API tier is available.",
+  "homepage_url": "https://gmapscrawl.com/",
+  "endpoint_url": "https://gmapscrawl.com/api/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_google_maps"
+  ],
+  "license": "Proprietary (hosted service)",
+  "provider": {
+    "name": "G Maps Crawl",
+    "url": "https://gmapscrawl.com/"
+  },
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "api-key",
+  "capability_tags": [
+    "api-access",
+    "research"
+  ]
+}
