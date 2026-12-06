@@ -1,0 +1,21 @@
+{
+  "slug": "youtube-advanced-suite",
+  "name": "Youtube Advanced Suite",
+  "category": "data",
+  "description": "Read-only MCP server over your own YouTube channel analytics: channel overview, videos, daily series, traffic sources with impressions and CTR, retention curves, audience and comments. It reads a local SQLite history that plaudo-yt captures from YouTube Studio with your own sign-in; the MCP server opens that database read-only and never calls YouTube. Unofficial, not affiliated with YouTube or Google.",
+  "homepage_url": "https://github.com/nicklaunches/youtube-advanced-suite",
+  "repository_url": "https://github.com/nicklaunches/youtube-advanced-suite",
+  "package_url": "https://www.npmjs.com/package/plaudo-yt",
+  "transports": ["stdio"],
+  "tools": ["yt_list_channels", "yt_channel_overview", "yt_list_videos", "yt_video_summary", "yt_daily_series", "yt_traffic_sources", "yt_traffic_source_details", "yt_retention_curve", "yt_audience", "yt_comments", "yt_describe_metrics", "yt_capture_status"],
+  "license": "MIT",
+  "capability_tags": ["database", "metrics"],
+  "risk_capabilities": [],
+  "deployment": "local",
+  "auth_method": "none",
+  "provider": {
+    "name": "nicklaunches",
+    "url": "https://github.com/nicklaunches"
+  },
+  "status": "active"
+}
