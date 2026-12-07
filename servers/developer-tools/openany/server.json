@@ -2,7 +2,7 @@
   "slug": "openany",
   "name": "OpenAny",
   "category": "developer-tools",
-  "description": "The B2A (business to agent) marketplace. One MCP endpoint for 3,200+ APIs and 168+ AI models. Browse free; pay per call.",
+  "description": "The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done. 168+ models and 4,200+ APIs, one key, pay per use, no subscriptions.",
   "homepage_url": "https://openany.si",
   "repository_url": "https://github.com/openanysi/openany-mcp",
   "documentation_url": "https://github.com/openanysi/openany-mcp#readme",
