@@ -1,0 +1,25 @@
+{
+  "slug": "imba-wallet",
+  "name": "IMBA Wallet Agent MCP",
+  "category": "data",
+  "description": "Official MIT MCP servers (keyless hosted docs at https://imbawallet.com/mcp/docs plus Ed25519 prepaid spend) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards funded with USDT/TON/BTC.",
+  "homepage_url": "https://imbawallet.com/mcp/docs",
+  "repository_url": "https://github.com/IMBAwallet/agent-mcp",
+  "package_url": "https://www.npmjs.com/package/@imba_wallet/agent-mcp-docs",
+  "transports": [
+    "streamable-http",
+    "stdio"
+  ],
+  "tools": [
+    "search_docs",
+    "get_doc",
+    "list_esim_countries",
+    "list_gift_cards"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "IMBA Wallet",
+    "url": "https://imbawallet.com"
+  },
+  "status": "active"
+}
