@@ -1,0 +1,33 @@
+{
+  "slug": "kleo",
+  "name": "Kleo",
+  "category": "design",
+  "description": "Hosted Streamable HTTP MCP server (OAuth 2.1) for making AI videos (Seedance 2.5, Kling 4.0 and Wan 3.0), pictures, voiceovers, music and narrated 4K films; each generation returns its credit price before it runs.",
+  "homepage_url": "https://kleooai.com/video-generation-mcp/",
+  "endpoint_url": "https://mcp.kleooai.com/mcp",
+  "documentation_url": "https://kleooai.com/video-generation-mcp/",
+  "transports": [
+    "streamable-http"
+  ],
+  "auth": "OAuth",
+  "tools": [
+    "kleo_adapt_prompt",
+    "kleo_storyboard_guide",
+    "kleo_upload_link",
+    "kleo_create_video",
+    "kleo_get_job",
+    "kleo_wait_for_video",
+    "kleo_get_result",
+    "kleo_cancel_job",
+    "kleo_list_templates",
+    "kleo_account",
+    "kleo_redeem",
+    "kleo_generate_thumbnail"
+  ],
+  "license": "Proprietary; hosted service",
+  "provider": {
+    "name": "Kleo AI",
+    "url": "https://kleooai.com"
+  },
+  "status": "active"
+}
