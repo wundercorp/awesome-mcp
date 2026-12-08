@@ -1,0 +1,33 @@
+{
+  "slug": "embarko",
+  "name": "Embarko",
+  "category": "developer-tools",
+  "description": "A shared workspace to publish, use and improve anything built with AI.",
+  "homepage_url": "https://embarko.ai",
+  "repository_url": "https://github.com/walkover-mcp/embarko",
+  "remote_endpoint_url": "https://mcp.embarko.ai/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "deploy_app",
+    "read_app",
+    "update_app",
+    "app_danger_zone"
+  ],
+  "license": "MIT (connector repository); hosted service",
+  "provider": {
+    "name": "Walkover",
+    "url": "https://embarko.ai"
+  },
+  "capability_tags": [
+    "automation"
+  ],
+  "risk_capabilities": [
+    "production-write",
+    "external-network-access"
+  ],
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "status": "active"
+}
