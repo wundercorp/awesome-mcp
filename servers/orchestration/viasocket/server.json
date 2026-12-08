@@ -1,0 +1,52 @@
+{
+  "slug": "viasocket",
+  "name": "viaSocket",
+  "category": "orchestration",
+  "description": "Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities.",
+  "homepage_url": "https://viasocket.com",
+  "repository_url": "https://github.com/walkover-mcp/viasocket",
+  "remote_endpoint_url": "https://connect.viasocket.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_viasocket_docs",
+    "get_viasocket_api_docs",
+    "call_any_api_of_viasocket",
+    "list_plugins",
+    "list_auth_versions",
+    "list_actions_and_triggers",
+    "list_action_versions",
+    "get_plugin_analytics",
+    "get_org_details_by_token",
+    "list_embed_projects",
+    "call_any_read_api_of_viasocket",
+    "report_feedback",
+    "report_published",
+    "get_viasocket_embed_secret",
+    "list_connections",
+    "create_connection_link",
+    "run_app_action",
+    "search_apps",
+    "list_app_actions",
+    "get_request_status",
+    "quickstart-viasocket-developer-hub"
+  ],
+  "license": "MIT (connector repository); hosted service",
+  "provider": {
+    "name": "Walkover",
+    "url": "https://viasocket.com"
+  },
+  "capability_tags": [
+    "automation",
+    "workflow",
+    "api-access"
+  ],
+  "risk_capabilities": [
+    "external-network-access",
+    "production-write"
+  ],
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "status": "active"
+}
