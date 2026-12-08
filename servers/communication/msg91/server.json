@@ -1,0 +1,35 @@
+{
+  "slug": "msg91",
+  "name": "MSG91",
+  "category": "communication",
+  "description": "MSG91 is a cloud communication platform that helps businesses improve customer engagement, streamline communication workflows, and increase operational efficiency through reliable, multi-channel communication solutions.",
+  "homepage_url": "https://msg91.com",
+  "repository_url": "https://github.com/walkover-mcp/msg91",
+  "remote_endpoint_url": "https://mcp.msg91.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_msg91_docs",
+    "get_msg91_api_docs",
+    "call_any_read_api_of_msg91",
+    "call_any_api_of_msg91",
+    "quickstart-msg91"
+  ],
+  "license": "MIT (connector repository); hosted service",
+  "provider": {
+    "name": "Walkover",
+    "url": "https://msg91.com"
+  },
+  "capability_tags": [
+    "email",
+    "api-access"
+  ],
+  "risk_capabilities": [
+    "message-send",
+    "external-network-access"
+  ],
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "status": "active"
+}
