@@ -1,0 +1,20 @@
+{
+  "slug": "desearch-mcp",
+  "name": "Desearch MCP",
+  "category": "data",
+  "description": "Search the web and extract content from public pages in MCP clients.",
+  "homepage_url": "https://desearch.ai/mcp",
+  "repository_url": "https://github.com/Desearch-ai/mcp-desearch",
+  "package_url": "https://www.npmjs.com/package/desearch-mcp-server",
+  "transports": [
+    "stdio",
+    "streamable-http"
+  ],
+  "tools": [],
+  "license": "MIT",
+  "provider": {
+    "name": "Desearch",
+    "url": "https://desearch.ai"
+  },
+  "status": "active"
+}
