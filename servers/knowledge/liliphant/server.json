@@ -1,0 +1,36 @@
+{
+  "slug": "liliphant",
+  "name": "Liliphant",
+  "category": "knowledge",
+  "description": "Liliphant joins your meetings and remembers the work across all of them.",
+  "homepage_url": "https://liliphant.com",
+  "repository_url": "https://github.com/walkover-mcp/liliphant",
+  "remote_endpoint_url": "https://mcp.liliphant.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_liliphant_docs",
+    "get_liliphant_api_docs",
+    "call_any_read_api_of_liliphant",
+    "call_any_api_of_liliphant",
+    "get_me",
+    "list_meetings",
+    "ask_a_question",
+    "quickstart-liliphant"
+  ],
+  "license": "MIT (connector repository); hosted service",
+  "provider": {
+    "name": "Walkover",
+    "url": "https://liliphant.com"
+  },
+  "capability_tags": [
+    "knowledge-search"
+  ],
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "status": "active"
+}
