@@ -1,0 +1,24 @@
+{
+  "slug": "playbook-mcp",
+  "name": "Playbook MCP",
+  "category": "knowledge",
+  "description": "Hosted MCP server with field-tested playbooks on launching, growing and shipping software that a coding agent can list, search and read chapter by chapter. Free volumes need no key; other volumes are paid and use a license key as a Bearer token.",
+  "homepage_url": "https://playbookmcp.com",
+  "repository_url": "https://github.com/HalberdLLC/playbook-plugin",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "list_playbooks",
+    "search",
+    "get_playbook",
+    "get_section",
+    "get_skill"
+  ],
+  "license": "Proprietary",
+  "provider": {
+    "name": "Halberd LLC",
+    "url": "https://playbookmcp.com"
+  },
+  "status": "active"
+}
