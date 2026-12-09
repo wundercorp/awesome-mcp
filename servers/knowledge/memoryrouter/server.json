@@ -1,0 +1,30 @@
+{
+  "slug": "memoryrouter",
+  "name": "MemoryRouter",
+  "category": "knowledge",
+  "description": "Hosted memory vault shared across the AI clients a person connects. Sign in once, pick one vault, and approve read or read/write scopes; clients search memories by meaning or by date window, save one approved memory, and consolidate reflections.",
+  "homepage_url": "https://memoryrouter.ai",
+  "repository_url": "https://github.com/John-Rood/memoryrouter-sdk",
+  "documentation_url": "https://docs.memoryrouter.ai/mcp",
+  "endpoint_url": "https://mcp.memoryrouter.ai/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_memories",
+    "date_search_memories",
+    "store_memory",
+    "memory_status",
+    "consolidate_memories",
+    "commit_reflections",
+    "inspect_memory"
+  ],
+  "auth": "OAuth",
+  "license": "Not specified (hosted service); SDK open source",
+  "provider": {
+    "name": "MemoryRouter",
+    "url": "https://memoryrouter.ai"
+  },
+  "status": "active",
+  "package_url": "https://mcp.memoryrouter.ai/mcp"
+}
