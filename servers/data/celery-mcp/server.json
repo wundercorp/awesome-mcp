@@ -1,0 +1,30 @@
+{
+  "slug": "celery-mcp",
+  "name": "Celery MCP",
+  "category": "data",
+  "description": "Local MCP for Celery's BNB Chain pixel-card game: inspect on-chain state, simulate and prepare unsigned gameplay transactions, and verify receipts. A separate user wallet reviews, signs and sends transactions; draws cost BNB, gas and a keeper prepayment.",
+  "homepage_url": "https://app.celery.trade/agents/",
+  "repository_url": "https://github.com/celery-pub/celery-agent",
+  "package_url": "https://github.com/celery-pub/celery-agent/releases",
+  "transports": ["stdio"],
+  "tools": [
+    "celery_inspect",
+    "celery_work",
+    "celery_prepare",
+    "celery_receipt",
+    "celery_plan",
+    "celery_queue",
+    "celery_advise",
+    "celery_operations"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "Celery",
+    "url": "https://app.celery.trade/"
+  },
+  "deployment": "local",
+  "auth_method": "none",
+  "capability_tags": ["api-access", "finance", "workflow"],
+  "risk_capabilities": ["external-network-access", "financial-transactions"],
+  "status": "active"
+}
