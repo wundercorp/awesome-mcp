@@ -1,0 +1,17 @@
+{
+  "slug": "scrapeatlas",
+  "name": "ScrapeAtlas",
+  "category": "communication",
+  "description": "Hosted MCP server for public social media and marketplace data from 60 platforms, returned as JSON, with 435 documented endpoints. The public social-media-agent-skills repository adds 17 research skills and a Claude Code plugin on top of it.",
+  "homepage_url": "https://scrapeatlas.com/mcp/",
+  "repository_url": "https://github.com/ScrapeAtlas/social-media-agent-skills",
+  "package_url": "",
+  "transports": ["streamable-http"],
+  "tools": [],
+  "license": "MIT",
+  "provider": {
+    "name": "ScrapeAtlas",
+    "url": "https://scrapeatlas.com"
+  },
+  "status": "active"
+}
