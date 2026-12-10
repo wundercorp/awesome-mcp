@@ -1,0 +1,26 @@
+{
+  "slug": "getleads",
+  "name": "GetLeads",
+  "category": "data",
+  "description": "Hosted MCP server for AI agents to search, count, enrich, and export B2B contacts and companies.",
+  "homepage_url": "https://www.getleads.io/mcp/",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_contacts",
+    "count_contacts",
+    "export_contacts",
+    "search_companies",
+    "lookup_decision_makers",
+    "getleads_enrich_person_batch",
+    "search_jobs",
+    "search_places"
+  ],
+  "license": "Proprietary",
+  "provider": {
+    "name": "GetLeads",
+    "url": "https://www.getleads.io"
+  },
+  "status": "active"
+}
