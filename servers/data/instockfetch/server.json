@@ -1,0 +1,32 @@
+{
+  "slug": "instockfetch",
+  "name": "InStockFetch",
+  "category": "data",
+  "description": "Read-only Target US product search, store inventory by ZIP code, prices, reviews, and store lookup using an InStockFetch API key.",
+  "homepage_url": "https://instockfetch.com/target-mcp-server",
+  "repository_url": "https://github.com/ecom-crawl/instockfetch-mcp",
+  "endpoint_url": "https://instockfetch.com/api/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "check_target_store_stock",
+    "get_target_product",
+    "search_target_products",
+    "browse_target_category",
+    "get_target_product_reviews",
+    "find_target_stores"
+  ],
+  "license": "Proprietary hosted service; MIT-licensed setup examples",
+  "provider": {
+    "name": "Ricci Flow",
+    "url": "https://instockfetch.com/"
+  },
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "api-key",
+  "capability_tags": [
+    "api-access",
+    "research"
+  ]
+}
