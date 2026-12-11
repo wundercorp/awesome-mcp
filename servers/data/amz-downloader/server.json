@@ -1,0 +1,36 @@
+{
+  "slug": "amz-downloader",
+  "name": "AMZ Downloader MCP",
+  "category": "data",
+  "description": "Retrieve available Amazon product images, grouped variant images, and listing videos, follow extraction jobs, and convert supported video playlists to MP4. An AMZ Downloader account and bearer API key are required.",
+  "homepage_url": "https://amzdownloader.com/",
+  "repository_url": "https://github.com/ecom-crawl/amzdownloader-mcp",
+  "documentation_url": "https://amzdownloader.com/docs/mcp-guide",
+  "endpoint_url": "https://amzdownloader.com/mcp",
+  "transports": [
+    "streamable-http",
+    "stdio"
+  ],
+  "tools": [
+    "amz_create_scrape",
+    "amz_get_scrape",
+    "amz_get_scrape_result",
+    "amz_get_product_media",
+    "amz_convert_video",
+    "amz_get_usage"
+  ],
+  "capability_tags": [
+    "api-access"
+  ],
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "deployment": "hosted",
+  "auth_method": "api-key",
+  "license": "MIT (local bridge)",
+  "provider": {
+    "name": "AMZ Downloader",
+    "url": "https://amzdownloader.com/"
+  },
+  "status": "active"
+}
