@@ -1,0 +1,26 @@
+{
+  "slug": "quarry",
+  "name": "Quarry",
+  "category": "knowledge",
+  "description": "Quarry gives writing assistants 12 tools to read saved Cloud manuscripts, search notes and research, and manage worldbuilding entries and relationships. Story Shack OAuth is required. Changes to private Cloud worlds require Quarry Premium.",
+  "homepage_url": "https://thestoryshack.com/writer-mcp/",
+  "package_url": "https://mcp.quarry.thestoryshack.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "capability_tags": [
+    "knowledge-search",
+    "research"
+  ],
+  "risk_capabilities": [
+    "production-write"
+  ],
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "license": "Proprietary",
+  "provider": {
+    "name": "Story Shack",
+    "url": "https://thestoryshack.com/"
+  },
+  "status": "active"
+}
