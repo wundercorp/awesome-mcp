@@ -1,0 +1,19 @@
+{
+  "slug": "runningcompass",
+  "name": "RunningCompass",
+  "category": "data",
+  "description": "Hosted read-only MCP server for finding public running events by location, date or distance and retrieving event details. Streamable HTTP at https://mcp.runningcompass.com/mcp, with no account or API key.",
+  "homepage_url": "https://www.runningcompass.com/",
+  "endpoint_url": "https://mcp.runningcompass.com/mcp",
+  "transports": ["streamable-http"],
+  "tools": ["search_events", "get_event"],
+  "license": "Proprietary (hosted service; private source)",
+  "provider": {
+    "name": "RunningCompass",
+    "url": "https://www.runningcompass.com/"
+  },
+  "deployment": "hosted",
+  "auth_method": "none",
+  "capability_tags": ["api-access"],
+  "status": "active"
+}
