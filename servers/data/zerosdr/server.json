@@ -1,0 +1,36 @@
+{
+  "slug": "zerosdr",
+  "name": "ZeroSDR",
+  "category": "data",
+  "description": "Research buyers and company signals, measure audiences for outbound offers, and prepare campaign drafts in an authorized ZeroSDR workspace. Campaign launch and reply sending require confirmation in ZeroSDR.",
+  "homepage_url": "https://zerosdr.ai/developers/mcp",
+  "repository_url": "https://github.com/NewOdysseyConsulting/zerosdr-mcp",
+  "endpoint_url": "https://mcp.zerosdr.ai/",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_leads",
+    "get_company_signals",
+    "get_assessment",
+    "create_campaign_draft"
+  ],
+  "license": "MIT (public connector configuration and documentation)",
+  "provider": {
+    "name": "New Odyssey Ltd",
+    "url": "https://zerosdr.ai"
+  },
+  "status": "active",
+  "deployment": "hosted",
+  "capability_tags": [
+    "api-access",
+    "research",
+    "workflow"
+  ],
+  "risk_capabilities": [
+    "production-write",
+    "external-network-access",
+    "message-send"
+  ],
+  "auth_method": "oauth"
+}
