@@ -1,0 +1,31 @@
+{
+  "slug": "lead-scorer",
+  "name": "Lead Scorer MCP",
+  "category": "communication",
+  "description": "Follow posts and comment threads on LinkedIn, X and Reddit, draft replies, schedule approved LinkedIn posts and track sales opportunities through closing in a connected Lead Scorer workspace.",
+  "homepage_url": "https://lead-scorer.com/mcp-server",
+  "repository_url": "https://github.com/nymphar-ai/lead-scorer-plugin",
+  "documentation_url": "https://lead-scorer.com/docs/mcp",
+  "endpoint_url": "https://mcp.lead-scorer.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "tools": [
+    "list_engagement_watches",
+    "get_engagement_post_comments",
+    "submit_engagement_reviews",
+    "create_content_post",
+    "schedule_content_post",
+    "list_opportunities",
+    "plan_opportunity_action",
+    "close_opportunity"
+  ],
+  "license": "UNLICENSED (proprietary)",
+  "provider": {
+    "name": "NYMPHAR.AI",
+    "url": "https://lead-scorer.com"
+  },
+  "status": "active"
+}
