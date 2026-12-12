@@ -1,0 +1,28 @@
+{
+  "slug": "chartable",
+  "name": "Chartable",
+  "category": "data",
+  "description": "Zero-auth remote Streamable HTTP MCP server (chartable.org/api/mcp, 5 live tools) for generating publication-ready editorial charts, browsing public datasets, querying podcast charts, searching podcasts, and creating podcast smartlinks.",
+  "homepage_url": "https://chartable.org",
+  "repository_url": "https://github.com/FlicLabs/chartable-mcp",
+  "documentation_url": "https://chartable.org",
+  "endpoint_url": "https://chartable.org/api/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "deployment": "hosted",
+  "auth_method": "none",
+  "tools": [
+    "create_chart",
+    "list_public_datasets",
+    "get_podcast_charts",
+    "search_podcasts",
+    "create_podcast_smartlink"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "Chartable",
+    "url": "https://chartable.org"
+  },
+  "status": "active"
+}
