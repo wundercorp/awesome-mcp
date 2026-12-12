@@ -1,0 +1,32 @@
+{
+  "slug": "mcpmails",
+  "name": "MCPMails",
+  "category": "communication",
+  "description": "Remote Streamable HTTP MCP server (85+ tools) for sending real physical USPS mail (4x6/6x9 photo postcards from $1.49, First-Class letters from $1.87, USPS Certified Mail + Electronic Return Receipt $12.99, MICR checks, bulk CSV, EDDM street drops) and managing bare-metal custom-domain email fleets with Stripe Checkout or HTTP x402 Base Mainnet USDC.",
+  "homepage_url": "https://mcpmails.com",
+  "repository_url": "https://github.com/FlicLabs/mcpmails-mcp",
+  "documentation_url": "https://mcpmails.com/docs",
+  "endpoint_url": "https://mcpmails.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "deployment": "hosted",
+  "auth_method": "api-key",
+  "tools": [
+    "physical_list_products",
+    "physical_estimate_postage",
+    "physical_verify_address",
+    "physical_create_postcard",
+    "physical_create_letter",
+    "physical_lookup_eddm_routes",
+    "physical_create_crypto_payment",
+    "physical_create_qr_landing",
+    "managed_provision_domain"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "MCPMails",
+    "url": "https://mcpmails.com"
+  },
+  "status": "active"
+}
