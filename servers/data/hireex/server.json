@@ -1,0 +1,24 @@
+{
+  "slug": "hireex",
+  "name": "Hireex",
+  "category": "data",
+  "description": "Discover vacancies and filter saved job listings in a local workspace. The optional --review-only mode exposes just the saved-job search tool.",
+  "homepage_url": "https://github.com/sipyourdrink-ltd/hireex/blob/main/docs/agent-setup.md",
+  "repository_url": "https://github.com/sipyourdrink-ltd/hireex",
+  "package_url": "",
+  "transports": [
+    "stdio"
+  ],
+  "tools": [
+    "find_jobs_to_review",
+    "read_shortlist",
+    "read_history",
+    "start_discovery"
+  ],
+  "license": "Hireex Job Seeker License 1.0 (source-available, non-commercial)",
+  "provider": {
+    "name": "Hireex",
+    "url": "https://github.com/sipyourdrink-ltd/hireex"
+  },
+  "status": "active"
+}
