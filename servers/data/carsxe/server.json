@@ -1,0 +1,30 @@
+{
+  "slug": "carsxe",
+  "name": "CarsXE",
+  "category": "data",
+  "description": "Vehicle data tools covering VIN decoding and specs, international VIN, license plate decoding, market value, vehicle history, images, recalls, lien and theft checks, year/make/model lookup, OBD-II code decoding, and VIN/plate extraction from photos.",
+  "homepage_url": "https://carsxe.com",
+  "repository_url": "https://github.com/carsxe/carsxe-mcp-server",
+  "endpoint_url": "https://mcp.carsxe.com/mcp?source=wundercorp",
+  "transports": [
+    "streamable-http"
+  ],
+  "auth": "api-key",
+  "license": "MIT",
+  "status": "active"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
