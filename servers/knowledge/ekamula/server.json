@@ -1,0 +1,38 @@
+{
+  "slug": "ekamula",
+  "name": "Ekamula",
+  "category": "knowledge",
+  "description": "Long-term memory for your AI.",
+  "homepage_url": "https://ekamula.com",
+  "repository_url": "https://github.com/walkover-mcp/ekamula",
+  "remote_endpoint_url": "https://mcp.ekamula.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "get_ekamula_api_docs",
+    "quickstart-ekamula",
+    "search_ekamula_docs",
+    "search_memory",
+    "call_any_api_of_ekamula",
+    "forget",
+    "remember",
+    "request_access",
+    "send_feedback_to_ekamula",
+    "setup_status"
+  ],
+  "license": "MIT (connector repository); hosted service",
+  "provider": {
+    "name": "Walkover",
+    "url": "https://ekamula.com"
+  },
+  "capability_tags": [
+    "knowledge-search"
+  ],
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "status": "active"
+}
