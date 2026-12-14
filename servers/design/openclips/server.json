@@ -1,0 +1,34 @@
+{
+  "slug": "openclips",
+  "name": "OpenClips MCP",
+  "category": "design",
+  "description": "Hosted Streamable HTTP MCP server for generating AI videos, images and ads in OpenClips.",
+  "homepage_url": "https://openclips.ai/mcp/",
+  "repository_url": "https://github.com/openclips/skills",
+  "package_url": "https://mcp.openclips.ai",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "list_skills",
+    "load_skill",
+    "list_my_workspaces",
+    "list_endpoints",
+    "call_api",
+    "list_creatives",
+    "get_creative",
+    "list_brands",
+    "get_brand",
+    "list_products",
+    "get_product",
+    "list_avatars",
+    "get_avatar",
+    "query_user_events"
+  ],
+  "license": "Proprietary hosted service; MIT skills repository",
+  "provider": {
+    "name": "OpenClips (Coinis)",
+    "url": "https://openclips.ai"
+  },
+  "status": "active"
+}
