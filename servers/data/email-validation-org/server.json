@@ -1,0 +1,30 @@
+{
+  "slug": "email-validation-org",
+  "name": "email-validation.org",
+  "category": "data",
+  "description": "Official hosted MCP server for email-validation.org. Agents check whether an email address can receive mail without sending a message (valid, invalid, catch-all, unknown or disposable, with a reason), read the credit balance, and run bulk list jobs. Remote Streamable HTTP endpoint at https://api.email-validation.org/mcp (EU data residency: https://api-eu.email-validation.org/mcp); Bearer API key or OAuth sign-in. Checks spend the account's prepaid credits; unknown results are not charged.",
+  "homepage_url": "https://email-validation.org/docs/mcp/",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "validate_email",
+    "get_credits",
+    "create_bulk_job",
+    "start_bulk_job",
+    "get_bulk_job",
+    "cancel_bulk_job"
+  ],
+  "license": "Proprietary",
+  "provider": {
+    "name": "Email Validation LLC",
+    "url": "https://email-validation.org/"
+  },
+  "capability_tags": [
+    "api-access",
+    "email"
+  ],
+  "deployment": "hosted",
+  "auth_method": "api-key",
+  "status": "active"
+}
