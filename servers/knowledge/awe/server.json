@@ -1,0 +1,19 @@
+{
+  "slug": "awe",
+  "name": "awe",
+  "category": "knowledge",
+  "description": "Hosted OAuth MCP personal assistant: memory, calendar, mail, files, reminders, and browser errands on your computer via Streamable HTTP.",
+  "homepage_url": "https://awe.run/mcp/",
+  "repository_url": "https://github.com/awehq/awe-mcp",
+  "package_url": "https://mcp.awe.run/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [],
+  "license": "MIT",
+  "provider": {
+    "name": "awe",
+    "url": "https://awe.run"
+  },
+  "status": "active"
+}
