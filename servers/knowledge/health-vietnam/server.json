@@ -1,0 +1,28 @@
+{
+  "slug": "health-vietnam",
+  "name": "Health Vietnam",
+  "category": "knowledge",
+  "description": "Zero-auth Remote Streamable HTTP MCP server providing 8-language medical guide search, a 2-level clinical knowledge graph, 28 specialties across 961 A-Z topics, and 13 WHO Asia-Pacific clinical calculators (BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, lipids, blood pressure).",
+  "homepage_url": "https://healthvietnam.com/en/ai-agent",
+  "repository_url": "https://github.com/healthvietnam/healthvietnam.com",
+  "remote_endpoint_url": "https://healthvietnam.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_medical_guides",
+    "calculate_health_metric",
+    "get_clinical_methodology",
+    "list_health_topics",
+    "get_medical_knowledge_graph"
+  ],
+  "capability_tags": [
+    "health",
+    "knowledge-search",
+    "research"
+  ],
+  "deployment": "hosted",
+  "auth_method": "none",
+  "license": "CC-BY-4.0",
+  "status": "active"
+}
