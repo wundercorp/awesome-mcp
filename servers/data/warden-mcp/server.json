@@ -1,0 +1,33 @@
+{
+  "slug": "warden-mcp",
+  "name": "Warden MCP",
+  "category": "data",
+  "description": "Remote MCP server for AI agents to find tokens, quote swaps and trade onchain on Base, BNB Chain, Robinhood Chain, Arc and Solana via Warden Token Terminal. Market tools need no auth; wallet and trading tools need a free Warden account via OAuth or an agent key.",
+  "homepage_url": "https://tokens.wardenprotocol.org/mcp",
+  "repository_url": "https://github.com/warden-protocol/warden-mcp",
+  "documentation_url": "https://github.com/warden-protocol/warden-mcp#readme",
+  "endpoint_url": "https://tokens.wardenprotocol.org/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "list_chains",
+    "search_tokens",
+    "trending_tokens",
+    "price_history",
+    "agent_permissions",
+    "request_session",
+    "session_request_status",
+    "quote_swap",
+    "prepare_swap",
+    "execute_swap",
+    "swap_status",
+    "get_wallet"
+  ],
+  "license": "Proprietary (hosted service; public docs repo)",
+  "provider": {
+    "name": "Warden Protocol",
+    "url": "https://wardenprotocol.org"
+  },
+  "status": "active"
+}
