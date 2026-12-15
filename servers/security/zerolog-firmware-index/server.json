@@ -1,0 +1,35 @@
+{
+  "slug": "zerolog-firmware-index",
+  "name": "ZeroLog Firmware Index",
+  "category": "security",
+  "description": "Free hosted read-only MCP server for querying server, storage, networking, and UPS hardware firmware baselines, vendor security advisories, CISA KEV matches, and batch version checks without an account.",
+  "homepage_url": "https://firmware-index.zerolog.ch/api-docs",
+  "package_url": "https://firmware-index.zerolog.ch/mcp",
+  "deployment": "hosted",
+  "auth_method": "none",
+  "transports": [
+    "streamable-http"
+  ],
+  "capability_tags": [
+    "api-access",
+    "knowledge-search",
+    "monitoring",
+    "security-analysis"
+  ],
+  "risk_capabilities": [],
+  "tools": [
+    "search_hardware",
+    "get_firmware",
+    "check_firmware",
+    "get_advisories",
+    "batch_check",
+    "get_recent_advisories",
+    "get_kev_advisories"
+  ],
+  "license": "Proprietary hosted service (free public read-only MCP and REST API)",
+  "provider": {
+    "name": "ZeroLog",
+    "url": "https://zerolog.ch"
+  },
+  "status": "active"
+}
