@@ -1,0 +1,22 @@
+{
+  "slug": "seobyagents",
+  "name": "SeoByAgents",
+  "category": "data",
+  "description": "Hosted keyword, SERP, backlink and AI-visibility research for agents. OAuth or API key and paid data credits required. Includes write and backlink-purchase tools; not read-only.",
+  "homepage_url": "https://seobyagents.com/docs",
+  "repository_url": "https://github.com/SeoByAgents/seobyagents",
+  "license": "Proprietary hosted service; MIT client",
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "capability_tags": [
+    "api-access",
+    "research",
+    "metrics"
+  ],
+  "risk_capabilities": [
+    "external-network-access",
+    "financial-transactions",
+    "production-write"
+  ]
+}
