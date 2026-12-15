@@ -1,0 +1,35 @@
+{
+  "slug": "quorumproof",
+  "name": "QuorumProof",
+  "category": "developer-tools",
+  "description": "Hosted release checks for SHA-256 receipts, decimal rounding and database support dates. Requests go to a public endpoint. Use synthetic or public inputs only.",
+  "homepage_url": "https://quorumproof.com/",
+  "documentation_url": "https://quorumproof.com/docs/",
+  "remote_endpoint_url": "https://quorumproof.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "audit_domain_security_posture",
+    "test_bankers_rounding_drift",
+    "calculate_rds_sql_extended_support_cost",
+    "lookup_eos_deadlines",
+    "list_quorumproof_packs_and_msp_fleet",
+    "verify_sha256_receipt",
+    "run_redteam_semantic_suite",
+    "run_aws_ergo_release_gate"
+  ],
+  "license": "Proprietary hosted service",
+  "provider": {
+    "name": "QuorumProof",
+    "url": "https://quorumproof.com/"
+  },
+  "status": "active",
+  "capability_tags": [
+    "testing",
+    "database"
+  ],
+  "risk_capabilities": [
+    "external-network-access"
+  ]
+}
