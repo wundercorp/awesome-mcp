@@ -1,0 +1,18 @@
+{
+  "slug": "relay-mcp",
+  "name": "Relay MCP",
+  "category": "knowledge",
+  "description": "Obsidian MCP server for Claude and ChatGPT. Read and edit notes in selected Relay Cloud folders.",
+  "homepage_url": "https://relay.md/mcp",
+  "package_url": "https://mcp.relay.md/mcp",
+  "transports": ["streamable-http"],
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "risk_capabilities": ["filesystem-write"],
+  "license": "Unknown (hosted service)",
+  "provider": {
+    "name": "Relay",
+    "url": "https://relay.md"
+  },
+  "status": "active"
+}
