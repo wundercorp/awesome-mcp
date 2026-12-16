@@ -1,0 +1,18 @@
+{
+  "slug": "postgale",
+  "name": "Postgale",
+  "category": "communication",
+  "description": "Lets clients publish and schedule posts to nine social networks, including Instagram, TikTok and LinkedIn, send WhatsApp Business messages, and optionally require human approval before anything goes live.",
+  "homepage_url": "https://postgale.com",
+  "repository_url": "https://github.com/postgale/postgale-mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [],
+  "license": "MIT",
+  "provider": {
+    "name": "Postgale",
+    "url": "https://postgale.com"
+  },
+  "status": "active"
+}
