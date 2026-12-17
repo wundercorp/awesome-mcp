@@ -1,0 +1,25 @@
+{
+  "slug": "agentest",
+  "name": "agentest",
+  "category": "developer-tools",
+  "description": "Local stdio MCP server that judges a recorded AI agent run (OpenTelemetry trace or framework log) with offline, deterministic checks, for example a tool called with the wrong arguments, a skipped approval, or a reply claiming success after a failed call. No LLM judge or network.",
+  "homepage_url": "https://github.com/srpadmanabhuni/agentest",
+  "repository_url": "https://github.com/srpadmanabhuni/agentest",
+  "documentation_url": "https://github.com/srpadmanabhuni/agentest/blob/main/docs/MCP.md",
+  "package_url": "https://pypi.org/project/agentest-ai/",
+  "transports": [
+    "stdio"
+  ],
+  "tools": [
+    "agentest_check_trace",
+    "agentest_list_checks",
+    "agentest_explain_check",
+    "agentest_convert_log"
+  ],
+  "license": "Apache-2.0",
+  "provider": {
+    "name": "srpadmanabhuni",
+    "url": "https://github.com/srpadmanabhuni"
+  },
+  "status": "active"
+}
