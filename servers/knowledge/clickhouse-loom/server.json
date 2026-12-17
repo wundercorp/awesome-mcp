@@ -1,0 +1,20 @@
+{
+  "slug": "clickhouse-loom",
+  "name": "ClickHouse Loom",
+  "category": "knowledge",
+  "description": "Self-hosted, Apache-2.0 MCP server for shared coding-agent memory linked to code: lessons follow renamed symbols and are flagged when the code changes, with a code index, document search and decision records in one server, stored in ClickHouse.",
+  "homepage_url": "https://loom.clickhouse.com",
+  "repository_url": "https://github.com/ClickHouse/loom",
+  "package_url": "https://pypi.org/project/clickhouse-loom/",
+  "documentation_url": "https://loom.clickhouse.com/docs/reference/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "loom_op",
+    "loom_search",
+    "loom_context_pack"
+  ],
+  "license": "Apache-2.0",
+  "status": "active"
+}
