@@ -1,0 +1,18 @@
+{
+  "slug": "gero-verify",
+  "name": "GERO Verify",
+  "category": "data",
+  "description": "Recalculate invoice totals and AI token charges at supplied rates, and flag repeated billing IDs in one batch. Send anonymous figures only.",
+  "homepage_url": "https://www.gero.uz/verify/",
+  "repository_url": "https://github.com/kadyrbekovhamit-cyber/gero-verify",
+  "endpoint_url": "https://www.gero.uz/api/mcp",
+  "transports": ["streamable-http"],
+  "tools": ["verify_invoice", "verify_usage", "verify_duplicates"],
+  "license": "UNLICENSED",
+  "provider": {"name": "GERO", "url": "https://www.gero.uz/"},
+  "deployment": "hosted",
+  "auth_method": "none",
+  "capability_tags": ["finance", "testing"],
+  "risk_capabilities": ["external-network-access"],
+  "status": "active"
+}
