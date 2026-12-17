@@ -1,0 +1,17 @@
+{
+  "slug": "wappalyzer",
+  "name": "Wappalyzer MCP",
+  "category": "data",
+  "description": "Identify website technologies, track software changes and find companies using specific technologies.",
+  "homepage_url": "https://www.wappalyzer.com/docs/integrations/mcp",
+  "repository_url": "https://github.com/wappalyzer/mcp",
+  "package_url": "https://www.npmjs.com/package/wappalyzer-mcp",
+  "transports": ["stdio", "streamable-http"],
+  "tools": ["Website lookup", "Technology history", "Company search", "Email verification"],
+  "license": "MIT",
+  "provider": {
+    "name": "Wappalyzer",
+    "url": "https://www.wappalyzer.com"
+  },
+  "status": "active"
+}
