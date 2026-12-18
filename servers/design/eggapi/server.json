@@ -1,0 +1,16 @@
+{
+  "slug": "eggapi",
+  "name": "EggAPI",
+  "category": "design",
+  "description": "Hosted Streamable HTTP MCP server for image and video generation. Registry ai.eggapi/eggapi. Users supply their own EggAPI Bearer API key.",
+  "homepage_url": "https://eggapi.ai/docs/mcp",
+  "endpoint_url": "https://api.eggapi.ai/mcp",
+  "transports": ["streamable-http"],
+  "license": "No declared license",
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "api-key",
+  "capability_tags": ["media-generation"],
+  "risk_capabilities": ["credential-access", "financial-transactions", "production-write"],
+  "telemetry_opt_in": false
+}
