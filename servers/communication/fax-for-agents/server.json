@@ -1,0 +1,39 @@
+{
+  "slug": "fax-for-agents",
+  "name": "Fax for Agents",
+  "category": "communication",
+  "description": "Send and receive faxes from AI agents, with an exact quote and a person's approval before each fax goes out.",
+  "homepage_url": "https://faxforagents.com/mcp/",
+  "repository_url": "https://github.com/faxforagents/mcp",
+  "package_url": "https://www.npmjs.com/package/faxforagents-mcp",
+  "transports": [
+    "streamable-http",
+    "stdio"
+  ],
+  "tools": [
+    "get_guide",
+    "get_fax_capabilities",
+    "prepare_fax",
+    "get_fax_document",
+    "quote_fax",
+    "send_approved_fax",
+    "get_fax_status",
+    "get_fax_receipt",
+    "list_faxes",
+    "get_fax_balance",
+    "cancel_fax",
+    "request_card_payment",
+    "get_card_payment_status",
+    "request_human_review",
+    "get_review_status",
+    "list_inbox",
+    "read_inbound_fax",
+    "extract_fax_data"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "Fax for Agents",
+    "url": "https://faxforagents.com"
+  },
+  "status": "active"
+}
