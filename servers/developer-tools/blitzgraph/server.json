@@ -1,0 +1,43 @@
+{
+  "slug": "blitzgraph",
+  "name": "BlitzGraph",
+  "category": "developer-tools",
+  "description": "Build and host apps from your AI agent with a managed graph database, a frontend, authentication and automated workflows.",
+  "homepage_url": "https://blitzgraph.com",
+  "repository_url": "https://github.com/Blitzapps/agent-plugins",
+  "documentation_url": "https://blitzgraph.com/docs",
+  "remote_endpoint_url": "https://blitzgraph.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "capability_tags": [
+    "database",
+    "automation",
+    "workflow",
+    "documentation"
+  ],
+  "risk_capabilities": [
+    "production-write",
+    "external-network-access",
+    "message-send",
+    "credential-access"
+  ],
+  "tools": [
+    "spaces.list",
+    "definitions.query",
+    "definitions.mutate",
+    "units.query",
+    "units.mutate",
+    "runs.query",
+    "runs.mutate",
+    "installations.query"
+  ],
+  "license": "MIT (agent plugins only). The hosted service is proprietary.",
+  "provider": {
+    "name": "Blitz",
+    "url": "https://blitzgraph.com"
+  },
+  "status": "active"
+}
