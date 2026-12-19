@@ -1,0 +1,28 @@
+{
+  "slug": "gradually-ai-benchmarks",
+  "name": "Gradually AI Benchmarks",
+  "category": "data",
+  "description": "Hosted read-only MCP server for looking up the Gradually Meta-Score for language models and the GraduallyBench tests for image generation, decisions, speech to text and text to speech. Streamable HTTP at https://mcp.gradually.ai/mcp, with no account or API key.",
+  "homepage_url": "https://www.gradually.ai/",
+  "endpoint_url": "https://mcp.gradually.ai/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "list_benchmarks",
+    "get_meta_score_leaderboard",
+    "get_benchmark_results",
+    "get_model_results"
+  ],
+  "license": "Proprietary (hosted service; private source)",
+  "provider": {
+    "name": "Gradually AI",
+    "url": "https://www.gradually.ai/"
+  },
+  "deployment": "hosted",
+  "auth_method": "none",
+  "capability_tags": [
+    "api-access"
+  ],
+  "status": "active"
+}
