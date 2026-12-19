@@ -1,0 +1,23 @@
+{
+  "slug": "finedata-mcp",
+  "name": "FineData MCP Server",
+  "category": "browser-automation",
+  "description": "Web scraping and structured data extraction with JavaScript rendering, captcha solving and proxies. Local stdio or remote Streamable HTTP. API key or OAuth 2.1.",
+  "homepage_url": "https://finedata.ai/mcp/",
+  "repository_url": "https://github.com/quality-network/finedata-mcp",
+  "package_url": "https://pypi.org/project/finedata-mcp/",
+  "transports": ["stdio", "streamable-http"],
+  "tools": [
+    "scrape_url",
+    "send_http_request",
+    "scrape_async",
+    "get_job_status",
+    "cancel_job",
+    "list_jobs",
+    "batch_scrape",
+    "get_batch_status",
+    "get_usage"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
