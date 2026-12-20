@@ -29,7 +29,7 @@
   ],
   "install_command": "npx -y brewpage-mcp",
   "auth": "None (anonymous); optional OAuth sign-in to a free BrewPage account",
-  "license": "Apache-2.0",
+  "license": "MIT",
   "provider": {
     "name": "BrewPage",
     "url": "https://brewpage.app"
