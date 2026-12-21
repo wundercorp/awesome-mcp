@@ -1,0 +1,42 @@
+{
+  "slug": "b2b-influencers",
+  "name": "B2B Influencers",
+  "category": "data",
+  "description": "Search B2B creators, newsletters and podcasts by topic, check sponsor mentions and compare published sponsorship prices.",
+  "homepage_url": "https://b2binfluencer.marketing/for-agents/",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "lookup",
+    "search_creators",
+    "get_creator",
+    "search_brands",
+    "get_brand",
+    "search_publications",
+    "get_publication",
+    "list_topics",
+    "get_sponsorship_index",
+    "list_shortlists",
+    "get_shortlist",
+    "get_sponsorship_options",
+    "find_sponsor_prospects",
+    "find_creators_for_brand",
+    "get_sponsorship_prices"
+  ],
+  "license": "Not specified (hosted service)",
+  "provider": {
+    "name": "B2B Influencers",
+    "url": "https://b2binfluencer.marketing/"
+  },
+  "deployment": "hosted",
+  "auth_method": "none",
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "capability_tags": [
+    "research",
+    "knowledge-search"
+  ],
+  "status": "active"
+}
