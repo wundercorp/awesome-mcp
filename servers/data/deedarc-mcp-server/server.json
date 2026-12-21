@@ -1,0 +1,22 @@
+{
+  "slug": "deedarc-mcp-server",
+  "name": "DeedArc MCP Server",
+  "category": "data",
+  "description": "UK bridging finance assumptions and indicative net advance calculations.",
+  "homepage_url": "https://deedarc.com/mcp/",
+  "repository_url": "",
+  "package_url": "",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "get_indicative_quote",
+    "get_case_guidance"
+  ],
+  "license": "proprietary",
+  "provider": {
+    "name": "Akii Technologies",
+    "url": "https://deedarc.com"
+  },
+  "status": "active"
+}
