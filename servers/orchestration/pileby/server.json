@@ -1,0 +1,37 @@
+{
+  "slug": "pileby",
+  "name": "Pileby",
+  "category": "orchestration",
+  "description": "Hosted Streamable HTTP MCP server for Pileby, a zero-login client information and document collection portal, at https://www.pileby.com/mcp (OAuth 2.1 + PKCE). Create and update client intake requests, check what is still missing, review and approve submissions, and export accepted client files.",
+  "homepage_url": "https://www.pileby.com",
+  "documentation_url": "https://www.pileby.com/integrations/",
+  "endpoint_url": "https://www.pileby.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "auth": "OAuth",
+  "tools": [
+    "request_list",
+    "request_list_missing",
+    "request_accepted_bundle",
+    "draft_create",
+    "draft_update",
+    "draft_read",
+    "draft_prepare_page",
+    "page_publish",
+    "page_unpublish",
+    "page_share",
+    "private_invite",
+    "follow_up",
+    "review_items",
+    "review_decide",
+    "export_create",
+    "approval_status"
+  ],
+  "license": "Proprietary",
+  "provider": {
+    "name": "Pileby",
+    "url": "https://www.pileby.com"
+  },
+  "status": "active"
+}
