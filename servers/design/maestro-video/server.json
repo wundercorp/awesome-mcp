@@ -1,0 +1,23 @@
+{
+  "slug": "maestro-video",
+  "name": "Maestro Video MCP",
+  "category": "design",
+  "description": "Turn a brief and optional reference media into a narrated video, edit or extend an existing production, and retrieve its progress and output by task ID.",
+  "homepage_url": "https://docs.acedata.cloud/en/mcp/maestro",
+  "repository_url": "https://github.com/AceDataCloud/MaestroMCP",
+  "package_url": "https://pypi.org/project/mcp-maestro/",
+  "transports": ["stdio", "streamable-http"],
+  "tools": [
+    "maestro_create_video",
+    "maestro_get_task",
+    "maestro_list_tasks"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "Ace Data Cloud",
+    "url": "https://platform.acedata.cloud/"
+  },
+  "capability_tags": ["media-generation", "workflow"],
+  "risk_capabilities": ["external-network-access", "credential-access", "production-write"],
+  "status": "active"
+}
