@@ -1,0 +1,38 @@
+{
+  "slug": "edge-signals",
+  "name": "Edge Signals",
+  "category": "data",
+  "description": "Hosted remote MCP server for AI agents: live EVM gas fees (single-chain and multi-chain), graded ERC-20 token verdicts and honeypot risk checks, wallet balances and nonces, token prices and price history, a crypto news brief, Polymarket odds, Hyperliquid funding signals, and a composite trade preflight. Paid tools settle per call in USDC on Base via x402; includes a free market pulse tool.",
+  "homepage_url": "https://signals.edge.report",
+  "repository_url": "https://github.com/konstantinbozukov/edge-signals-kits",
+  "remote_endpoint_url": "https://signals.edge.report/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "token_verdict_before_buy",
+    "token_verdict_batch",
+    "live_gas_before_submit",
+    "token_risk_before_buy",
+    "crypto_brief",
+    "erc20_balance",
+    "wallet_nonce",
+    "wallet_balances",
+    "wallet_full_bundle",
+    "polymarket_odds",
+    "token_price",
+    "token_price_history",
+    "signals_bundle",
+    "signals_funding_extremes",
+    "signals_funding_spreads",
+    "gas_multi_chain",
+    "trade_preflight",
+    "edge_signals_market_pulse"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "Edge Signals",
+    "url": "https://signals.edge.report"
+  },
+  "status": "active"
+}
