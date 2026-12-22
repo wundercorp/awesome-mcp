@@ -1,0 +1,29 @@
+{
+  "slug": "pathmint",
+  "name": "Pathmint",
+  "category": "security",
+  "description": "Hosted remote MCP server that checks an x402 seller before an agent pays: live-versus-dead ping, listing price versus live 402 price check, seller payment history, a composite seller vet report, pay clearance, and a Messari price gate. Paid tools settle per call in USDC on Base via x402; includes a free basic probe tool.",
+  "homepage_url": "https://pathmint.edge.report",
+  "repository_url": "https://github.com/konstantinbozukov/edge-signals-kits",
+  "remote_endpoint_url": "https://pathmint.edge.report/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "token_verdict_graded",
+    "ping_x402_before_pay",
+    "token_risk_before_buy",
+    "x402_pay_clearance",
+    "messari_gate_before_pay",
+    "listing_check_before_pay",
+    "seller_payments",
+    "pathmint_seller_vet",
+    "pathmint_probe_basic"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "Pathmint",
+    "url": "https://pathmint.edge.report"
+  },
+  "status": "active"
+}
