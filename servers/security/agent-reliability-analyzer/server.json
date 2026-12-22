@@ -1,0 +1,21 @@
+{
+  "slug": "agent-reliability-analyzer",
+  "name": "Agent Reliability Analyzer",
+  "category": "security",
+  "description": "Local stdio MCP server (`trustabl mcp`) that scans AI agent and MCP server code with deterministic rules for reliability and security misconfigurations and returns the findings as JSON.",
+  "homepage_url": "https://github.com/trustabl/agent-reliability-analyzer",
+  "repository_url": "https://github.com/trustabl/agent-reliability-analyzer",
+  "transports": [
+    "stdio"
+  ],
+  "tools": [
+    "scan",
+    "version"
+  ],
+  "license": "Apache-2.0",
+  "provider": {
+    "name": "Trustabl",
+    "url": "https://github.com/trustabl"
+  },
+  "status": "active"
+}
