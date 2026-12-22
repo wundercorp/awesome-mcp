@@ -11,9 +11,11 @@
   ],
   "tools": [
     "suggest_places",
+    "check_call",
     "place_call",
     "get_call_result",
-    "answer_question"
+    "answer_question",
+    "cancel_call"
   ],
   "license": "MIT (client, skill and plugins repo); hosted call service is proprietary",
   "provider": {
