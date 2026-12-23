@@ -1,0 +1,18 @@
+{
+  "slug": "all-ai-forms-catalog",
+  "name": "ALL AI FORMS Catalog",
+  "category": "data",
+  "description": "Free read-only hosted remote MCP server to search the ALL AI FORMS catalog of blank state and federal forms, templates and workflow guides.",
+  "homepage_url": "https://allaiforms.com",
+  "package_url": "https://allaiforms.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [],
+  "license": "Proprietary; hosted service",
+  "provider": {
+    "name": "All AI LLC",
+    "url": "https://allaiforms.com"
+  },
+  "status": "active"
+}
