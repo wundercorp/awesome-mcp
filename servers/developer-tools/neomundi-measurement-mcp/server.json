@@ -1,0 +1,32 @@
+{
+  "slug": "neomundi-measurement-mcp",
+  "name": "NeoMundi Measurement MCP",
+  "category": "developer-tools",
+  "description": "Submit an AI response for measurement and inspect the status and source of each returned signal.",
+  "homepage_url": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+  "repository_url": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+  "package_url": "https://github.com/neomundi-io/neomundi-measurement-mcp/releases/tag/v0.3.0",
+  "transports": [
+    "stdio",
+    "streamable-http"
+  ],
+  "tools": [
+    "measure_execution"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "NeoMundi",
+    "url": "https://neomundi.io"
+  },
+  "status": "active",
+  "capability_tags": [
+    "testing",
+    "metrics"
+  ],
+  "risk_capabilities": [
+    "external-network-access",
+    "credential-access"
+  ],
+  "deployment": "local",
+  "auth_method": "api-key"
+}
