@@ -1,0 +1,19 @@
+{
+  "slug": "getbyte",
+  "name": "getByte",
+  "category": "data",
+  "description": "Official hosted MCP server of getByte for Brazilian data lookups: vehicle plate, FIPE, CPF, CNPJ, credit restrictions and professional registries, plus account balance and usage. Requires a getByte account (OAuth); lookups are prepaid per request.",
+  "homepage_url": "https://getbyte.co/mcp",
+  "repository_url": "",
+  "package_url": "",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [],
+  "license": "Proprietary (hosted service)",
+  "provider": {
+    "name": "getByte",
+    "url": "https://getbyte.co"
+  },
+  "status": "active"
+}
