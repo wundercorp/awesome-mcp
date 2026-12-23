@@ -1,0 +1,28 @@
+{
+  "slug": "tenderline",
+  "name": "Tenderline.uk",
+  "category": "data",
+  "description": "Read-only UK public procurement intelligence for searching live tenders, inspecting notices, profiling buyers and suppliers, and reviewing lot-level competition.",
+  "homepage_url": "https://tenderline.uk/ai-assistant",
+  "repository_url": "https://github.com/vividanalyticsuk/tenderline-ai-integrations",
+  "package_url": "https://mcp.tenderline.uk/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_opportunities",
+    "get_tender",
+    "buyer_profile",
+    "supplier_profile",
+    "find_competitors",
+    "market_stats",
+    "cpv_lookup",
+    "recent_awards"
+  ],
+  "license": "Proprietary",
+  "provider": {
+    "name": "Vivid Analytics Ltd",
+    "url": "https://tenderline.uk/"
+  },
+  "status": "active"
+}

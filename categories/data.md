@@ -5,7 +5,7 @@
 
 Retrieve, transform, and analyze structured or external datasets
 
-**21 servers**
+**22 servers**
 
 | Server | Description | Transport | Project links |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@ Retrieve, transform, and analyze structured or external datasets
 | ParlayAPI | Sports odds, player props, public event discovery, and account usage; account data tools require your own API key and allowances. | stdio | [Homepage](https://parlay-api.com/) · [GitHub](https://github.com/JacobiusMakes/parlay-api-mcp) · [Package](https://pypi.org/project/parlayapi-mcp/) |
 | Reach by Locus: Google Business Profile MCP | Hosted Google Business Profile MCP (GBP MCP) for local SEO: read profiles, reviews, performance, Google Maps rankings, competitors and leads; preview and approve review replies, posts, profile edits and photo changes. Streamable HTTP at https://reach.locus-intelligence.com/api/mcp with Reach account OAuth 2.1. Google connection state, permissions and plan limits apply; a free plan is available. | streamable-http | [Homepage](https://reach.locus-intelligence.com/google-business-profile-mcp) |
 | Talivia Revenue Analytics | Install and verify revenue-first website analytics, then connect traffic and customer journeys to payment attribution. | streamable-http, stdio | [Homepage](https://talivia.com/ai-agent-kit) · [GitHub](https://github.com/talivia-group/agent) · [Package](https://www.npmjs.com/package/@talivia/agent) |
+| Tenderline.uk | Read-only UK public procurement intelligence for searching live tenders, inspecting notices, profiling buyers and suppliers, and reviewing lot-level competition. | streamable-http | [Homepage](https://tenderline.uk/ai-assistant) · [GitHub](https://github.com/vividanalyticsuk/tenderline-ai-integrations) · [Package](https://mcp.tenderline.uk/mcp) |
 | The Stall | 191 pay-per-call data tools via x402 on Base — stocks, crypto/DeFi, macro, SEC filings, compliance, global news, social momentum. No API keys. | streamable-http | [Homepage](https://the-stall.intuitek.ai/) · [GitHub](https://github.com/thebrierfox/the-stall) |
 | Unfetch | Google Ads MCP reporting for campaign spend, conversions, and search terms, plus Google Analytics, Google Search Console, keyword research, and web research with OAuth and read-only account access. | streamable-http | [Homepage](https://unfetch.com/) · [GitHub](https://github.com/unfetch-com/agent-plugin) |
 | Vaneform | Hosted MCP for free website traffic lookups: estimated monthly visits, trends, top countries, and traffic-source mix for any domain, plus leaderboards of growing sites and AI tools. | streamable-http | [Homepage](https://vaneform.com/mcp) · [GitHub](https://github.com/vaneform/vaneform-mcp) |
