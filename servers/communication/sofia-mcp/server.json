@@ -1,0 +1,19 @@
+{
+  "slug": "sofia-mcp",
+  "name": "Sofia MCP",
+  "category": "communication",
+  "description": "Draft and schedule social posts, reuse images and compare engagement across connected social accounts through a hosted OAuth server.",
+  "homepage_url": "https://docs.sofia-post.com/en/developers/mcp",
+  "repository_url": "https://github.com/badjilounes/sofia-mcp",
+  "package_url": "",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [],
+  "license": "Proprietary",
+  "provider": {
+    "name": "Sofia",
+    "url": "https://www.sofia-post.com/"
+  },
+  "status": "active"
+}
