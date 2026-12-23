@@ -1,0 +1,19 @@
+{
+  "slug": "ai-fusion-one",
+  "name": "AI Fusion One",
+  "category": "data",
+  "description": "Hosted remote MCP server and pay-per-call REST API for AI agents: source-attributed company and product lookups, supplier verification evidence and public-data checks, with 3 free trial calls a day.",
+  "homepage_url": "https://theaiworldnetwork.com",
+  "repository_url": "https://github.com/aifusionone/aifusionone-mcp",
+  "package_url": "https://theaiworldnetwork.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [],
+  "license": "Proprietary; hosted service",
+  "provider": {
+    "name": "All AI LLC",
+    "url": "https://theaiworldnetwork.com"
+  },
+  "status": "active"
+}
