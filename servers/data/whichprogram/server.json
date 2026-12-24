@@ -1,0 +1,18 @@
+{
+  "slug": "whichprogram",
+  "name": "whichprogram",
+  "category": "data",
+  "description": "Search affiliate programs by country or network, inspect individual offers, and compare commissions, cookie windows and payout terms for two to four programs. The hosted service is free and read-only. No account or API key is required. The public repository contains client configurations and the registry manifest.",
+  "homepage_url": "https://www.whichprogram.com/en",
+  "repository_url": "https://github.com/blogmojo/whichprogram-connectors",
+  "documentation_url": "https://www.whichprogram.com/mcp/help",
+  "endpoint_url": "https://www.whichprogram.com/mcp",
+  "transports": ["streamable-http"],
+  "tools": ["search_affiliate_programs", "get_affiliate_program", "compare_affiliate_programs"],
+  "deployment": "hosted",
+  "auth_method": "none",
+  "capability_tags": ["research", "knowledge-search"],
+  "risk_capabilities": [],
+  "license": "Proprietary hosted service",
+  "status": "active"
+}
