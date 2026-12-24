@@ -1,0 +1,13 @@
+{
+  "slug": "pangolinfo-amazon-reviews-mcp",
+  "name": "Pangolinfo Amazon Reviews MCP",
+  "category": "data",
+  "description": "Official read-only MCP server for Amazon review research with complaint signals, ratings and media filters.",
+  "homepage_url": "https://www.pangolinfo.com/amazon-review-api/",
+  "repository_url": "https://github.com/Pangolin-spg/amazon-reviews-mcp",
+  "package_url": "https://www.npmjs.com/package/pangolinfo-amazon-reviews-mcp",
+  "transports": ["stdio"],
+  "tools": ["Amazon reviews", "Ratings", "Review media filters", "Complaint signals"],
+  "license": "MIT",
+  "status": "active"
+}
