@@ -1,0 +1,19 @@
+{
+  "slug": "sophon-mcp",
+  "name": "Sophon MCP",
+  "category": "security",
+  "description": "Read-only, zero-dependency MIT MCP server for offline auditing of PDF black-box redaction leaks, residual /Info and XMP metadata, OOXML fidelity fixtures, and 16 open voice-agent benchmarks.",
+  "homepage_url": "https://sophon-mcp.readthedocs.io/en/latest/",
+  "repository_url": "https://github.com/Sophon-LLC/sophon-mcp",
+  "package_url": "https://registry.modelcontextprotocol.io/v0/servers?search=sophon-mcp",
+  "transports": [
+    "stdio",
+    "streamable-http"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "Sophon LLC",
+    "url": "https://sophoninc.com"
+  },
+  "status": "active"
+}
