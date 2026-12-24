@@ -1,0 +1,39 @@
+{
+  "slug": "nodemender",
+  "name": "NodeMender",
+  "category": "observability",
+  "description": "Check enrolled Linux VPS connectivity, inspect systemd services and read permitted logs. Workspace roles and per-host policies restrict access. Changes such as restarts may require approval. Signed receipts record operations.",
+  "homepage_url": "https://nodemender.com/",
+  "repository_url": "https://github.com/Aibitious-Labs/nodemender-mcp",
+  "documentation_url": "https://nodemender.com/docs/nodemender",
+  "endpoint_url": "https://mcp.nodemender.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "deployment": "hosted",
+  "auth": "OAuth",
+  "auth_method": "oauth",
+  "capability_tags": [
+    "logs",
+    "monitoring",
+    "incident-response"
+  ],
+  "risk_capabilities": [
+    "external-network-access",
+    "production-write",
+    "filesystem-write",
+    "arbitrary-code-execution"
+  ],
+  "tools": [
+    "nodemender_hosts",
+    "nodemender_capabilities",
+    "nodemender_service_status",
+    "nodemender_receipts"
+  ],
+  "license": "Proprietary hosted service. Public documentation and examples under Apache-2.0.",
+  "provider": {
+    "name": "NodeMender",
+    "url": "https://nodemender.com/"
+  },
+  "status": "active"
+}
