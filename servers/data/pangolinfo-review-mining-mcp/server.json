@@ -1,0 +1,13 @@
+{
+  "slug": "pangolinfo-review-mining-mcp",
+  "name": "Pangolinfo Review Mining MCP",
+  "category": "data",
+  "description": "Official read-only MCP server that mines Amazon reviews for complaint signals, sentiment trends and complaint topics.",
+  "homepage_url": "https://www.pangolinfo.com/amazon-review-api/",
+  "repository_url": "https://github.com/Pangolin-spg/pangolinfo-review-mining-mcp",
+  "package_url": "https://www.npmjs.com/package/pangolinfo-review-mining-mcp",
+  "transports": ["stdio"],
+  "tools": ["Amazon review complaint detection", "Sentiment trends", "Complaint topics"],
+  "license": "MIT",
+  "status": "active"
+}
