@@ -1,0 +1,29 @@
+{
+  "slug": "vesk-code-mcp",
+  "name": "Vesk Code MCP",
+  "category": "developer-tools",
+  "description": "Streamable HTTP MCP for coding agents to inspect ROS 2 interfaces, select supported node checks, and review verification evidence. Hosted checks require Vesk sign-in and access.",
+  "homepage_url": "https://www.vesk.app/#install",
+  "repository_url": "https://github.com/vesk-robotics/vesk-code-mcp-claude-code",
+  "documentation_url": "https://www.vesk.app/#install",
+  "remote_endpoint_url": "https://www.vesk.app/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "capabilities",
+    "describe_ros_checks",
+    "search_ros_interfaces",
+    "lookup_ros_reference",
+    "verify_ros_node",
+    "repair_ros_node",
+    "list_hosted_jobs",
+    "compare_hosted_jobs"
+  ],
+  "license": "MIT (Claude Code plugin setup); hosted service proprietary",
+  "provider": {
+    "name": "Vesk",
+    "url": "https://www.vesk.app"
+  },
+  "status": "active"
+}
