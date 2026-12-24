@@ -1,0 +1,42 @@
+{
+  "slug": "blazly",
+  "name": "Blazly",
+  "category": "data",
+  "description": "Remote MCP server for Blazly's SEO, GEO and AI visibility agents: site audits, keyword research, AI visibility across Google AI Overview, ChatGPT, Claude, Gemini and Grok, brand sentiment, blog writing and publishing. Needs a Blazly API key (Basic plan or above).",
+  "homepage_url": "https://www.blazly.ai",
+  "repository_url": "https://github.com/Blazly/Blazly-cursor-plugin",
+  "documentation_url": "https://docs.blazly.ai/docs/blazly/mcp-tools",
+  "package_url": "https://app.blazly.ai/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "get_project",
+    "keyword_research",
+    "site_audit",
+    "write_seo_blog",
+    "write_geo_blog",
+    "humanize_text",
+    "find_ranking_opportunities",
+    "find_backlinks",
+    "serp_tracking",
+    "ai_visibility",
+    "brand_sentiment",
+    "competitor_research",
+    "prompt_research",
+    "local_seo_audit",
+    "find_b2b_leads",
+    "search_console_and_analytics",
+    "get_task_result",
+    "publish_post",
+    "schedule_task",
+    "list_scheduled_tasks",
+    "cancel_scheduled_task"
+  ],
+  "license": "Proprietary (hosted service; Cursor plugin repository MIT)",
+  "provider": {
+    "name": "Blazly",
+    "url": "https://www.blazly.ai"
+  },
+  "status": "active"
+}
