@@ -1,0 +1,28 @@
+{
+  "slug": "baywick-property-market",
+  "name": "Baywick Property Market",
+  "category": "data",
+  "description": "Compare recorded house sales across England and Wales postcode districts, check a budget, see South London resale outcomes and explain home estimates. Read-only, no key.",
+  "homepage_url": "https://www.baywick.co.uk/developers/mcp/",
+  "repository_url": "",
+  "package_url": "",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "get_coverage",
+    "find_districts_by_budget",
+    "compare_postcode_districts",
+    "compare_resales",
+    "what_changed",
+    "find_home",
+    "explain_home_estimate",
+    "compare_viewings"
+  ],
+  "license": "Proprietary",
+  "provider": {
+    "name": "Baywick",
+    "url": "https://www.baywick.co.uk/"
+  },
+  "status": "active"
+}
