@@ -1,0 +1,23 @@
+{
+  "slug": "litmiq-mcp-security-server",
+  "name": "Litmiq MCP Security Server",
+  "category": "security",
+  "description": "Remote MCP server that runs static security scans of public GitHub MCP server and AI agent repositories and returns a 0-100 score and an A+ to F grade, with scorecard links and Security Index search.",
+  "homepage_url": "https://litmiq.com/mcp",
+  "repository_url": "https://github.com/litmiq/mcp-security-server",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "scan_repo",
+    "get_scorecard",
+    "search_security_index",
+    "get_benchmark_stats"
+  ],
+  "license": "MIT (documentation repository; hosted service)",
+  "provider": {
+    "name": "Litmiq",
+    "url": "https://litmiq.com"
+  },
+  "status": "active"
+}
