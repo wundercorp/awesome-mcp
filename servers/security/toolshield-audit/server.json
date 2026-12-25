@@ -1,0 +1,22 @@
+{
+  "slug": "toolshield-audit",
+  "name": "toolshield-audit",
+  "category": "security",
+  "description": "MCP server and CLI that audit MCP servers and tool configurations for prompt injection risks, permissions issues, and tool hygiene; scans are free and require no API key.",
+  "homepage_url": "https://app.toolshield-audit.workers.dev/",
+  "repository_url": "https://github.com/lazarus426666/toolshield-audit",
+  "package_url": "https://www.npmjs.com/package/toolshield-audit",
+  "documentation_url": "https://app.toolshield-audit.workers.dev/docs",
+  "remote_endpoint_url": "https://app.toolshield-audit.workers.dev/mcp",
+  "transports": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth_method": "none",
+  "license": "MIT",
+  "provider": {
+    "name": "toolshield-audit",
+    "url": "https://app.toolshield-audit.workers.dev/"
+  },
+  "status": "active"
+}
