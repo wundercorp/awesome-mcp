@@ -1,0 +1,16 @@
+{
+  "slug": "seele-mcp",
+  "name": "Seele MCP",
+  "category": "developer-tools",
+  "description": "Hosted MCP service for creating and revising game projects from coding agents, checking project status, and generating media. Project and media generation consume Koin.",
+  "homepage_url": "https://www.seeles.ai/mcp",
+  "repository_url": "https://github.com/SeeleAI/seele-mcp",
+  "documentation_url": "https://github.com/SeeleAI/seele-mcp#readme",
+  "package_url": "https://openapi.seeles.ai/mcp",
+  "transports": ["streamable-http"],
+  "tools": ["create_project", "continue_project", "get_project", "list_projects", "generate_media", "get_generation", "get_koin_balance"],
+  "license": "Apache-2.0 client plugins; hosted service subject to Seele terms",
+  "license_url": "https://github.com/SeeleAI/seele-mcp/blob/master/LICENSE",
+  "provider": {"name": "Seele AI", "url": "https://www.seeles.ai/"},
+  "status": "active"
+}
