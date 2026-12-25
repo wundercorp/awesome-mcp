@@ -1,0 +1,29 @@
+{
+  "slug": "toolshield-audit",
+  "name": "ToolShield Audit",
+  "category": "security",
+  "description": "Scans public repositories, GitHub Actions workflows, Dockerfiles, and MCP tool definitions for risky patterns and returns structured findings.",
+  "homepage_url": "https://app.toolshield-audit.workers.dev/",
+  "repository_url": "https://github.com/lazarus426666/toolshield-audit",
+  "package_url": "https://www.npmjs.com/package/toolshield-audit",
+  "documentation_url": "https://app.toolshield-audit.workers.dev/docs",
+  "remote_endpoint_url": "https://app.toolshield-audit.workers.dev/mcp",
+  "install_command": "npx -y toolshield-audit --mcp",
+  "transports": ["stdio", "streamable-http"],
+  "tools": [
+    "audit_mcp_tools",
+    "audit_agent_rules",
+    "audit_github_actions",
+    "audit_github_repo",
+    "audit_dockerfile",
+    "get_pro_checkout_link",
+    "pro_deep_audit",
+    "claim_pro_key"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "ToolShield Audit",
+    "url": "https://app.toolshield-audit.workers.dev/"
+  },
+  "status": "active"
+}
