@@ -1,0 +1,41 @@
+{
+  "slug": "txguard",
+  "name": "TxGuard",
+  "category": "security",
+  "description": "Hosted pre-sign security MCP server for AI agents that checks unsigned Web3 transactions, tokens, EIP-712 signatures and x402 payment requests on 10 EVM chains and Solana, returning ALLOW, WARN or BLOCK.",
+  "homepage_url": "https://txguard.aiutino-sfida.workers.dev",
+  "repository_url": "https://github.com/idioma/txguard",
+  "documentation_url": "https://txguard.aiutino-sfida.workers.dev/docs",
+  "remote_endpoint_url": "https://txguard.aiutino-sfida.workers.dev/mcp",
+  "transports": [
+    "streamable-http",
+    "stdio"
+  ],
+  "tools": [
+    "tx_verdict",
+    "token_check",
+    "address_check",
+    "typed_data_check",
+    "x402_check",
+    "wallet_guard",
+    "batch_wallet_guard",
+    "tx_preflight",
+    "token_verdict",
+    "address_report",
+    "typed_data_report",
+    "guard_report",
+    "x402_report",
+    "batch_token_verdict",
+    "batch_guard_report"
+  ],
+  "authentication": {
+    "type": "none",
+    "notes": "Free verdict tools need no account or API key; optional forensic report tools are paid per call via x402 (USDC on Base)."
+  },
+  "provider": {
+    "name": "TxGuard",
+    "url": "https://txguard.aiutino-sfida.workers.dev"
+  },
+  "license": "MIT",
+  "status": "active"
+}
