@@ -1,0 +1,17 @@
+{
+  "slug": "codetrendy",
+  "name": "CodeTrendy",
+  "category": "data",
+  "description": "Search a directory of startups, dev tools and online products, read full listings, find alternatives and see what is trending. Hosted, read-only, no API key. Paid listings rank first in results.",
+  "homepage_url": "https://codetrendy.com/mcp",
+  "repository_url": "",
+  "package_url": "",
+  "transports": ["streamable-http"],
+  "tools": ["search_listings", "get_listing", "find_alternatives", "browse_category", "list_categories", "get_trending", "get_site_of_the_day"],
+  "license": "Proprietary",
+  "provider": {
+    "name": "CodeTrendy",
+    "url": "https://codetrendy.com"
+  },
+  "status": "active"
+}
