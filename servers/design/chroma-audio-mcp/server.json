@@ -1,0 +1,30 @@
+{
+  "slug": "chroma-audio-mcp",
+  "name": "Chroma Audio MCP",
+  "category": "design",
+  "description": "Read-only MCP server (stdio and Streamable HTTP) for discovering 38 native Win64 VST3/VST2 and Universal macOS AUv2/VST3 audio plugins, CC0 studio packs, browser audio tools, SHA-256 verification proofs, and Homebrew/Scoop install commands.",
+  "homepage_url": "https://haidood.github.io/chroma-release/",
+  "repository_url": "https://github.com/haidood/chroma-audio-mcp",
+  "package_url": "https://chroma-cdn.chromaaudio.workers.dev/mcp",
+  "transports": [
+    "stdio",
+    "streamable-http"
+  ],
+  "tools": [
+    "search_chroma_plugins",
+    "recommend_plugin_chain",
+    "calculate_bundle_quote",
+    "get_free_downloads",
+    "get_verification_proofs",
+    "get_live_traction_stats",
+    "get_plugin_details",
+    "list_bundles_and_licensing",
+    "get_install_commands"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "Chroma Audio",
+    "url": "https://haidood.github.io/chroma-release/"
+  },
+  "status": "active"
+}
