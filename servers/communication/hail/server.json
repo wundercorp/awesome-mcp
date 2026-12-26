@@ -1,0 +1,23 @@
+{
+  "slug": "hail",
+  "name": "Hail",
+  "category": "communication",
+  "description": "Give your AI a real phone number and email inbox. Run an AI receptionist or answering service, and handle calls, texts, and email with MCP, API, and webhooks.",
+  "homepage_url": "https://hail.so",
+  "repository_url": "https://github.com/hail-hq/hail",
+  "transports": [
+    "streamable-http",
+    "stdio"
+  ],
+  "tools": [
+    "place_call",
+    "send_sms",
+    "send_email"
+  ],
+  "license": "AGPL-3.0-or-later",
+  "provider": {
+    "name": "Hail",
+    "url": "https://hail.so/mcp"
+  },
+  "status": "active"
+}
