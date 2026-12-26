@@ -1,0 +1,18 @@
+{
+  "slug": "black-seo-analyzer-local",
+  "name": "Black SEO Analyzer (local MCP)",
+  "category": "data",
+  "description": "Local desktop and command-line technical SEO crawler with stdio MCP, URL-level findings, and crawl comparisons. Crawl results are stored locally; a time-limited trial and paid license are available.",
+  "homepage_url": "https://www.blackseoanalyzer.com/",
+  "repository_url": "https://github.com/sethblack/black-seo-analyzer",
+  "transports": [
+    "stdio"
+  ],
+  "tools": [],
+  "license": "Proprietary",
+  "provider": {
+    "name": "Fiscus Technology, LLC",
+    "url": "https://www.blackseoanalyzer.com/"
+  },
+  "status": "active"
+}
