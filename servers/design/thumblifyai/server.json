@@ -1,0 +1,36 @@
+{
+  "slug": "thumblifyai",
+  "name": "ThumblifyAI",
+  "category": "design",
+  "description": "Create and edit YouTube thumbnails from prompts, sketches and reference images, or search for thumbnail ideas by video topic.",
+  "homepage_url": "https://thumblifyai.com",
+  "repository_url": "https://github.com/heyalizaid/thumblifyai-plugin",
+  "documentation_url": "https://thumblifyai.com/agents/mcp-server",
+  "endpoint_url": "https://api.thumblifyai.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "generate_thumbnail",
+    "style_match_thumbnail",
+    "ultra_edit",
+    "recreate_thumbnail",
+    "sketch_to_thumbnail",
+    "find_thumbnail_inspirations"
+  ],
+  "license": "Proprietary hosted service (MIT plugin configuration)",
+  "provider": {
+    "name": "ThumblifyAI",
+    "url": "https://thumblifyai.com"
+  },
+  "status": "active",
+  "authentication": {
+    "streamable-http": {
+      "methods": [
+        "OAuth",
+        "API key bearer token"
+      ]
+    }
+  },
+  "requirements": "An active Creator, Influencer or Pro Studio subscription is required. Image tools use 1 to 3 credits per successful operation. Inspiration search uses no credits."
+}
