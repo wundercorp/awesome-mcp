@@ -1,0 +1,35 @@
+{
+  "slug": "supermacaw",
+  "name": "SuperMacaw",
+  "category": "data",
+  "description": "Brand owners can compare partner referrals, sales and commissions over OAuth on a live, paid program with verified tracking and approve proposed changes separately.",
+  "homepage_url": "https://supermacaw.com/docs/mcp",
+  "repository_url": "https://github.com/heyalizaid/supermacaw-plugin",
+  "package_url": "",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "whoami",
+    "analytics_overview",
+    "referrals_list",
+    "commissions_list",
+    "payouts_list"
+  ],
+  "license": "Proprietary",
+  "provider": {
+    "name": "SuperMacaw",
+    "url": "https://supermacaw.com"
+  },
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "capability_tags": [
+    "finance",
+    "metrics"
+  ],
+  "risk_capabilities": [
+    "production-write",
+    "message-send"
+  ]
+}
