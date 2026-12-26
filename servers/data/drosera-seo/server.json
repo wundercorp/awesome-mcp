@@ -1,0 +1,18 @@
+{
+  "slug": "drosera-seo",
+  "name": "Drosera SEO",
+  "category": "data",
+  "description": "Hosted OAuth MCP for technical SEO crawls, URL-level findings, page reports, and crawl comparisons. Connect an AI assistant without running a local crawler.",
+  "homepage_url": "https://www.droseraseo.com/en/mcp",
+  "package_url": "https://mcp.droseraseo.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [],
+  "license": "Proprietary (hosted service; private source)",
+  "provider": {
+    "name": "Fiscus Technology, LLC",
+    "url": "https://www.droseraseo.com/"
+  },
+  "status": "active"
+}
