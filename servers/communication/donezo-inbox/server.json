@@ -1,0 +1,15 @@
+{
+  "slug": "donezo-inbox",
+  "name": "Donezo Inbox",
+  "category": "communication",
+  "description": "Search and organize Gmail and Outlook messages, draft replies, and use dedicated agent inboxes over OAuth. Sending requires approval by default.",
+  "homepage_url": "https://donezoinbox.com/integrations/claude-and-codex/docs/",
+  "transports": ["streamable-http"],
+  "tools": [],
+  "license": "Proprietary",
+  "provider": {
+    "name": "Donezo",
+    "url": "https://donezoinbox.com/"
+  },
+  "status": "active"
+}
