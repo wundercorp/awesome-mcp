@@ -2,7 +2,7 @@
   "slug": "hail",
   "name": "Hail",
   "category": "communication",
-  "description": "Give your AI a real phone number and email inbox. Run an AI receptionist or answering service, and handle calls, texts, and email with MCP, API, and webhooks.",
+  "description": "Give your AI a real phone number and email inbox. Run an AI receptionist, support agent, sales agent, or personal assistant. Build on MCP, API, and webhooks.",
   "homepage_url": "https://hail.so",
   "repository_url": "https://github.com/hail-hq/hail",
   "transports": [
