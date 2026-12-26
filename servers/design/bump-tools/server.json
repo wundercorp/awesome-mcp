@@ -1,0 +1,63 @@
+{
+  "slug": "bump-tools",
+  "name": "Bump Tools",
+  "category": "design",
+  "description": "Remote Streamable HTTP MCP server (36 deterministic non-AI tools) and 8 Agent Skills for independent musicians: audio mastering, EBU R128 LUFS metering, Track Report, Cover Art Studio, Stem Prep, split sheets, DistroKid/TuneCore/CD Baby royalty CSV auditing, Spotify playlist bot forensics, MixTranslate acoustics, ZeroWUP STFT repair, DJ library conversion, and guitar rig physics.",
+  "homepage_url": "https://tools.bump.fm",
+  "repository_url": "https://github.com/BumpIntoPresent/bump-tools-mcp",
+  "documentation_url": "https://tools.bump.fm/mcp",
+  "endpoint_url": "https://tools.bump.fm/api/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "capability_tags": [
+    "api-access",
+    "media-generation",
+    "workflow"
+  ],
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "tools": [
+    "bump_track_report",
+    "bump_quick_master",
+    "bump_lufs_loudness_meter",
+    "bump_release_readiness_checker",
+    "bump_cover_art_studio",
+    "bump_music_metadata_tagger",
+    "bump_audio_converter",
+    "bump_release_planner",
+    "bump_royalty_ledger",
+    "bump_playlist_forensics",
+    "bump_click_bridge",
+    "bump_direct_beat",
+    "bump_mix_translate",
+    "bump_zerowup_dsp",
+    "bump_audio_spectrogram_inspector",
+    "bump_bpm_key_finder",
+    "bump_bpm_delay_calculator",
+    "bump_vocal_range_finder",
+    "bump_stem_prep",
+    "bump_beat_chopper_sampler",
+    "bump_audio_to_midi",
+    "bump_chord_progression_generator",
+    "bump_lyric_rhyme_studio",
+    "bump_crate_vault",
+    "bump_raw_take",
+    "bump_slow_tab",
+    "bump_stick_bridge",
+    "bump_stage_cue",
+    "bump_tuner",
+    "bump_rig_physics",
+    "bump_serial_bench",
+    "bump_plugin_capsule",
+    "bump_viral_hook_clipper",
+    "bump_music_visualizer",
+    "bump_pitch_speed_changer",
+    "bump_audio_trimmer_looper"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
