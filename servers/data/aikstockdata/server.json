@@ -1,0 +1,25 @@
+{
+  "name": "aikstockdata",
+  "display_name": "AI K-Stock Data",
+  "description": "Free Korean stock end-of-day closes and DART disclosures for AI agents. No signup, no API key. Not real-time; end-of-day closes.",
+  "category": "data",
+  "repository": "https://github.com/na77tech-creator/aikstockdata",
+  "homepage": "https://aikstockdata.com",
+  "license": "MIT",
+  "language": "TypeScript",
+  "transports": ["streamable-http"],
+  "auth": {
+    "type": "none",
+    "env": []
+  },
+  "install": {
+    "remote": "https://mcp.aikstockdata.com/mcp"
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false
+  },
+  "tools": [],
+  "tags": ["korean-stocks", "finance", "dart", "market-data", "end-of-day"]
+}
