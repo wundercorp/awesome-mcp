@@ -1,0 +1,34 @@
+{
+  "slug": "dataroute",
+  "name": "DataRoute",
+  "category": "data",
+  "description": "Unified public data API gateway and Streamable HTTP MCP hub covering 20 live routes across Social (X, Reddit, YouTube, TikTok, Instagram), Sites (DNS/TLS/RDAP, Tranco/Majestic ranks), Web Capture (Markdown, screenshots, dossiers, structured extraction), and Search (autocomplete, Google SERP) with HTTP 200-only USD billing.",
+  "homepage_url": "https://dataroute.dev/mcp-docs",
+  "repository_url": "https://github.com/dataroute-dev/dataroute-mcp",
+  "package_url": "https://dataroute.dev/mcp",
+  "transports": [
+    "streamable-http",
+    "stdio"
+  ],
+  "tools": [
+    "catalog_search",
+    "catalog_describe",
+    "route_call",
+    "account_balance"
+  ],
+  "capability_tags": [
+    "api-access",
+    "research"
+  ],
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "deployment": "hosted",
+  "auth_method": "api-key",
+  "license": "MIT (MCP proxy and skills repo); hosted service",
+  "provider": {
+    "name": "DataRoute",
+    "url": "https://dataroute.dev"
+  },
+  "status": "active"
+}
