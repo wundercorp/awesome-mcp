@@ -1,0 +1,19 @@
+{
+  "slug": "peeve",
+  "name": "Peeve",
+  "category": "communication",
+  "description": "Peeve is an AI customer support agent that replaces your help desk, or syncs with Zendesk, Freshdesk or Intercom for teams that keep theirs. Its remote MCP server lets an assistant work in Peeve as the signed-in user.",
+  "homepage_url": "https://docs.peeve.ai/mcp/overview",
+  "transports": [
+    "streamable-http"
+  ],
+  "license": "Proprietary (hosted service; private source)",
+  "provider": {
+    "name": "Peeve",
+    "url": "https://peeve.ai"
+  },
+  "status": "active",
+  "deployment": "hosted",
+  "auth": "oauth",
+  "endpoint": "https://mcp.peeve.ai/mcp"
+}
