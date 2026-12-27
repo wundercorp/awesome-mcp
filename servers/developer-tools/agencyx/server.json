@@ -1,0 +1,17 @@
+{
+  "slug": "agencyx",
+  "name": "AgencyX",
+  "category": "developer-tools",
+  "description": "Hosted MCP server for the AgencyX website builder: create and edit pages, blog posts, forms and SEO settings, and publish small-business websites.",
+  "homepage_url": "https://agencyx.dev/developers",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [],
+  "license": "Proprietary",
+  "provider": {
+    "name": "AgencyX",
+    "url": "https://agencyx.dev"
+  },
+  "status": "active"
+}
