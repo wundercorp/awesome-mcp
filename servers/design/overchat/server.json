@@ -1,0 +1,34 @@
+{
+  "slug": "overchat",
+  "name": "Overchat",
+  "category": "design",
+  "description": "Hosted Streamable HTTP MCP server for generating and editing images and videos with 60 AI models.",
+  "homepage_url": "https://overchat.ai/mcp",
+  "repository_url": "",
+  "package_url": "https://api.overchat.ai/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "get_account",
+    "list_models",
+    "list_presets",
+    "get_price",
+    "generate_image",
+    "generate_video",
+    "get_result",
+    "list_widgets",
+    "run_widget",
+    "list_characters",
+    "create_character",
+    "list_media",
+    "upload_file",
+    "get_balance"
+  ],
+  "license": "Proprietary",
+  "provider": {
+    "name": "Overchat",
+    "url": "https://overchat.ai"
+  },
+  "status": "active"
+}
