@@ -1,0 +1,19 @@
+{
+  "slug": "nyria",
+  "name": "Nyria",
+  "category": "finance",
+  "description": "Hosted MCP server (Streamable HTTP, one token per strategy) that lets an agent preview and send trade alerts; a bot places each order in your own broker or exchange account, or on a free paper account.",
+  "homepage_url": "https://nyria.io/signals/mcp",
+  "repository_url": "https://github.com/Nyria-LLC/nyria-mcp",
+  "package_url": "",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [],
+  "license": "MIT",
+  "provider": {
+    "name": "Nyria",
+    "url": "https://nyria.io"
+  },
+  "status": "active"
+}
