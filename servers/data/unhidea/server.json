@@ -1,0 +1,43 @@
+{
+  "slug": "unhidea",
+  "name": "Unhidea Research & Market Intelligence MCP",
+  "category": "data",
+  "description": "Strictly read-only remote Streamable HTTP MCP v2.0 server with 11 tools and 8 workflow prompts covering institutional equity research commentary, multi-bank daily/weekly briefings, live market flash/calendars, U.S. Congress trades, SPX options stress, and Fed indicators.",
+  "homepage_url": "https://unhidea.com/en/mcp",
+  "documentation_url": "https://unhidea.com/en/mcp",
+  "package_url": "https://mcp.unhidea.com/mcp",
+  "endpoint_url": "https://mcp.unhidea.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "capability_tags": [
+    "finance",
+    "research",
+    "knowledge-search",
+    "api-access"
+  ],
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "tools": [
+    "search",
+    "fetch",
+    "company_brief",
+    "research_analysis",
+    "briefings",
+    "market_pulse",
+    "market_flash",
+    "market_calendar",
+    "congress_trades",
+    "market_indicators",
+    "my_favorites"
+  ],
+  "license": "Proprietary (hosted service; private source)",
+  "provider": {
+    "name": "Unhidea",
+    "url": "https://unhidea.com/en/"
+  },
+  "status": "active"
+}
