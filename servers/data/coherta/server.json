@@ -1,0 +1,26 @@
+{
+  "slug": "coherta",
+  "name": "Coherta",
+  "category": "data",
+  "description": "Review B2B sales campaigns, lead lists and LinkedIn post engagement in a connected Coherta workspace. Requires Coherta Extended. Tools can also update campaigns and send messages.",
+  "homepage_url": "https://www.coherta.com/uk",
+  "repository_url": "https://github.com/Coherta/cursor",
+  "endpoint_url": "https://mcp.coherta.com/mcp",
+  "license": "Proprietary hosted service",
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "capability_tags": [
+    "api-access",
+    "metrics",
+    "workflow"
+  ],
+  "risk_capabilities": [
+    "external-network-access",
+    "message-send",
+    "production-write"
+  ],
+  "transports": [
+    "streamable-http"
+  ]
+}
