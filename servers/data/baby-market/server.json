@@ -1,0 +1,34 @@
+{
+  "slug": "baby-market",
+  "name": "Mami S Nami Baby Marketplace",
+  "category": "data",
+  "description": "Search public baby product listings by city and condition, compare prices and plan a kit within a budget. Seller request and listing tools provide links without submitting forms or posting ads.",
+  "homepage_url": "https://mamisnami.ru/mcp/",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_marketplace",
+    "find_stores",
+    "request_goods",
+    "sell_item",
+    "buyer_demand",
+    "find_offers",
+    "price_summary",
+    "compare_models",
+    "build_kit"
+  ],
+  "license": "Hosted service, no software license asserted",
+  "provider": {
+    "name": "Mami S Nami Baby Marketplace",
+    "url": "https://mamisnami.ru/mcp/"
+  },
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "none",
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "telemetry_opt_in": false,
+  "endpoint_url": "https://mamisnami.ru/mcp/"
+}
