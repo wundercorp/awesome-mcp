@@ -1,0 +1,40 @@
+{
+  "slug": "transcriptfeed",
+  "name": "TranscriptFeed",
+  "category": "data",
+  "description": "Hosted Streamable HTTP MCP server (io.github.transcriptfeed/transcriptfeed-mcp, 9 read-only tools) and MIT stdio proxy for public YouTube transcripts, chapter-aware RAG chunks, 100-video batch extraction, metadata, search, comments, playlists, and 0-credit Atom RSS feeds.",
+  "homepage_url": "https://transcriptfeed.com/mcp-guide",
+  "repository_url": "https://github.com/transcriptfeed/transcriptfeed-mcp",
+  "endpoint_url": "https://transcriptfeed.com/mcp",
+  "transports": [
+    "streamable-http",
+    "stdio"
+  ],
+  "tools": [
+    "youtube_get_account",
+    "youtube_get_transcript",
+    "youtube_batch_transcripts",
+    "youtube_get_video",
+    "youtube_get_channel_latest",
+    "youtube_list_channel_videos",
+    "youtube_get_playlist",
+    "youtube_search_videos",
+    "youtube_get_comments"
+  ],
+  "capability_tags": [
+    "api-access",
+    "knowledge-search",
+    "research"
+  ],
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "deployment": "hosted",
+  "auth_method": "api-key",
+  "license": "MIT (MCP proxy and skills repo); hosted API service",
+  "provider": {
+    "name": "TranscriptFeed",
+    "url": "https://transcriptfeed.com/"
+  },
+  "status": "active"
+}
