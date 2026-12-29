@@ -1,0 +1,20 @@
+{
+  "slug": "askserp",
+  "name": "AskSERP",
+  "category": "data",
+  "description": "Hosted MCP server that lets an AI client read your own Google Search Console, Google Analytics 4 and Bing Webmaster data after you sign in with Google. It can also submit sitemaps to Google and send page addresses to Bing and IndexNow when asked. Closed source; 15 free lookups in total, then a one-time $59 payment.",
+  "homepage_url": "https://askserp.com",
+  "transports": [
+    "streamable-http"
+  ],
+  "capability_tags": ["api-access", "metrics"],
+  "risk_capabilities": ["external-network-access", "production-write"],
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "license": "Proprietary",
+  "provider": {
+    "name": "AskSERP",
+    "url": "https://askserp.com"
+  },
+  "status": "active"
+}
