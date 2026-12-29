@@ -1,0 +1,32 @@
+{
+  "slug": "upvotepulse-mcp",
+  "name": "UpvotePulse",
+  "category": "data",
+  "description": "Read-only public Reddit data MCP server exposing 7 tools for subreddit posts, post details, nested comment trees, keyword search, author snapshots, and saved monitor events (unaffiliated with Reddit, Inc.).",
+  "homepage_url": "https://upvotepulse.com/",
+  "documentation_url": "https://upvotepulse.com/mcp/",
+  "repository_url": "https://github.com/upvotepulse/upvotepulse-mcp",
+  "remote_endpoint_url": "https://upvotepulse.com/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "get_subreddit_posts",
+    "get_post",
+    "get_post_comments",
+    "search_reddit_posts",
+    "get_user_overview",
+    "get_user_posts",
+    "list_monitor_events"
+  ],
+  "authentication": {
+    "type": "api-key",
+    "authorization": "Bearer token"
+  },
+  "provider": {
+    "name": "UpvotePulse",
+    "url": "https://upvotepulse.com/"
+  },
+  "license": "MIT",
+  "status": "active"
+}
