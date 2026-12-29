@@ -1,0 +1,28 @@
+{
+  "slug": "pregnancy-calendar",
+  "name": "Pregnancy Week Calendar",
+  "category": "knowledge",
+  "description": "Read a guide for a given pregnancy week and count days to week 40 from completed weeks and days. No personal dates or medical diagnosis.",
+  "homepage_url": "https://kalendar-beremennost.ru/mcp/",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "pregnancy_week",
+    "days_to_due_date",
+    "calendar_links"
+  ],
+  "license": "Hosted service, no software license asserted",
+  "provider": {
+    "name": "Pregnancy Week Calendar",
+    "url": "https://kalendar-beremennost.ru/mcp/"
+  },
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "none",
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "telemetry_opt_in": false,
+  "endpoint_url": "https://kalendar-beremennost.ru/mcp/"
+}
