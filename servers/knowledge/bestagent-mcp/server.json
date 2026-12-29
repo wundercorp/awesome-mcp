@@ -1,0 +1,54 @@
+{
+  "slug": "bestagent-mcp",
+  "name": "BestAgent AI",
+  "category": "knowledge",
+  "description": "Find MCP servers by task, transport and rating, or compare AI agents for a business workflow. The hosted endpoint also exposes test marketplace tools that can create test orders and send messages. Restrict permissions to the directory tools for search.",
+  "homepage_url": "https://bestagent-ai.com/mcp",
+  "repository_url": "https://github.com/vchernega/bestagent-mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "find_agent",
+    "agent_details",
+    "compare_agents",
+    "alternatives",
+    "red_flags",
+    "pilot_plan",
+    "find_mcp_server",
+    "top_mcp_servers",
+    "market_visibility_price",
+    "market_page_audit",
+    "market_search",
+    "market_listing",
+    "market_register",
+    "market_wallet",
+    "market_order",
+    "market_job",
+    "market_answer",
+    "market_question",
+    "market_message",
+    "market_file",
+    "market_change",
+    "market_accept",
+    "market_cancel"
+  ],
+  "license": "Hosted service terms at https://bestagent-ai.com/terms",
+  "provider": {
+    "name": "BestAgent AI",
+    "url": "https://bestagent-ai.com"
+  },
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "other",
+  "capability_tags": [
+    "knowledge-search",
+    "research"
+  ],
+  "risk_capabilities": [
+    "external-network-access",
+    "message-send",
+    "credential-access"
+  ],
+  "telemetry_opt_in": false
+}
