@@ -1,0 +1,42 @@
+{
+  "slug": "remmap",
+  "name": "RemMap",
+  "category": "security",
+  "description": "Local MCP server and CLI that finds AI agent, MCP and skill configs and audits them offline, along with CI workflows and infrastructure files.",
+  "homepage_url": "https://remmap.com",
+  "repository_url": "https://github.com/remmapai/remmap",
+  "package_url": "https://pypi.org/project/remmap/",
+  "transports": [
+    "stdio"
+  ],
+  "tools": [
+    "audit_ai_security",
+    "audit_crawl_log",
+    "audit_deps",
+    "audit_network",
+    "audit_runtime",
+    "audit_site",
+    "audit_site_agent_readiness",
+    "audit_telemetry",
+    "compliance_report",
+    "cra_and_packs",
+    "doctor_check",
+    "explain_rule",
+    "guard_check",
+    "list_modules",
+    "map_framework",
+    "optimize_repo",
+    "redteam_scan",
+    "scan_agents",
+    "scan_diff",
+    "scan_repo",
+    "scan_snippet",
+    "siem_config",
+    "threat_feed",
+    "triage_advisory",
+    "triage_snapshot",
+    "watch_status"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
