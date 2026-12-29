@@ -1,0 +1,31 @@
+{
+  "slug": "privacy-tor-onion",
+  "name": "Privacy Tor Onion",
+  "category": "security",
+  "description": "Find publisher references, compare a public onion hostname with a saved publisher record and review Tor Metrics estimates. Checks use snapshots without probing sites or detecting a client IP.",
+  "homepage_url": "https://bestagent-ai.com/mcp-servers/privacy-tor-onion",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "tor_search",
+    "onion_directory",
+    "tor_verify",
+    "tor_status",
+    "tor_metrics",
+    "privacy_check"
+  ],
+  "license": "Hosted service, no software license asserted",
+  "provider": {
+    "name": "Privacy Tor Onion",
+    "url": "https://bestagent-ai.com/mcp-servers/privacy-tor-onion"
+  },
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "none",
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "telemetry_opt_in": false,
+  "endpoint_url": "https://bestagent-ai.com/privacy-mcp/mcp"
+}
