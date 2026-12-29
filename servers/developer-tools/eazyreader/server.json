@@ -1,0 +1,26 @@
+{
+  "slug": "eazyreader",
+  "name": "EazyReader",
+  "category": "developer-tools",
+  "description": "Hosted MCP server that lets an agent show Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in.",
+  "homepage_url": "https://eazyreader.ai",
+  "repository_url": "https://github.com/Chiadok/eazyreader",
+  "documentation_url": "https://eazyreader.ai/agents/setup",
+  "remote_endpoint_url": "https://eazyreader.ai/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "view_markdown",
+    "make_open_link",
+    "publish_markdown",
+    "get_install_info",
+    "register_agent"
+  ],
+  "license": "MIT (setup docs and examples; hosted service is proprietary)",
+  "provider": {
+    "name": "EazyReader",
+    "url": "https://eazyreader.ai"
+  },
+  "status": "active"
+}
