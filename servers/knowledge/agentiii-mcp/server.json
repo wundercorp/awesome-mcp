@@ -1,0 +1,35 @@
+{
+  "slug": "agentiii-mcp",
+  "name": "AgentIII AI Marketplace",
+  "category": "knowledge",
+  "description": "Search a Russian-language directory of AI agents by department, compare agents, find setup guides and look up MCP integrations. Six read-only tools. Filtering the MCP search by connection properties selects projects under common ownership.",
+  "homepage_url": "https://agentiii.ru/mcp/",
+  "repository_url": "https://github.com/vchernega/agentiii-mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_agents",
+    "get_agent",
+    "compare_agents",
+    "list_departments",
+    "search_guides",
+    "find_mcp"
+  ],
+  "license": "Hosted service terms at https://agentiii.ru/terms/",
+  "provider": {
+    "name": "AgentIII AI Marketplace",
+    "url": "https://agentiii.ru"
+  },
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "none",
+  "capability_tags": [
+    "knowledge-search",
+    "research"
+  ],
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "telemetry_opt_in": false
+}
