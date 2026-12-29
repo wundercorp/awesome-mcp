@@ -1,0 +1,31 @@
+{
+  "slug": "bestagent-vpn",
+  "name": "BestAgent VPN",
+  "category": "security",
+  "description": "Look up routing rules for a hostname or Android package and interpret BestAgent VPN error codes. Diagnostics use anonymous values supplied by the user. No device access or configuration changes.",
+  "homepage_url": "https://bestagent-ai.com/mcp-servers/bestagent-vpn",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "check_route",
+    "list_route_groups",
+    "get_policy_version",
+    "diagnose_connection",
+    "analyze_app_usage",
+    "explain_error"
+  ],
+  "license": "Hosted service, no software license asserted",
+  "provider": {
+    "name": "BestAgent VPN",
+    "url": "https://bestagent-ai.com/mcp-servers/bestagent-vpn"
+  },
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "none",
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "telemetry_opt_in": false,
+  "endpoint_url": "https://bestagent-ai.com/vpn/mcp"
+}
