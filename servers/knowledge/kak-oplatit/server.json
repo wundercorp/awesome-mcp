@@ -1,0 +1,37 @@
+{
+  "slug": "kak-oplatit",
+  "name": "Kak Oplatit – Payment Guide",
+  "category": "knowledge",
+  "description": "Look up Russian-language subscription guides, estimate costs and convert currencies at reference rates. No account access or payment execution.",
+  "homepage_url": "https://kak-oplatit.com/mcp-server/",
+  "repository_url": "",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "find_guides",
+    "read_guide",
+    "list_services",
+    "estimate_payment",
+    "convert_currency",
+    "calculate_remaining",
+    "card_for_task",
+    "payment_steps"
+  ],
+  "license": "Hosted service, no software license asserted",
+  "provider": {
+    "name": "Kak Oplatit – Payment Guide",
+    "url": "https://kak-oplatit.com/mcp-server/"
+  },
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "none",
+  "capability_tags": [
+    "knowledge-search",
+    "finance"
+  ],
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "telemetry_opt_in": false
+}
