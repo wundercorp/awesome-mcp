@@ -1,0 +1,32 @@
+{
+  "slug": "vpn-ne-rabotaet",
+  "name": "VPN Ne Rabotaet – VPN Transparency",
+  "category": "security",
+  "description": "Compare VPN providers by their published privacy policies, audit disclosures and supporting sources. This does not test a network connection or certify a provider.",
+  "homepage_url": "https://vpn-ne-rabotaet.ru/mcp/",
+  "repository_url": "",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "vpn_transparency_rating",
+    "find_privacy_guides",
+    "get_item"
+  ],
+  "license": "Hosted service, no software license asserted",
+  "provider": {
+    "name": "VPN Ne Rabotaet – VPN Transparency",
+    "url": "https://vpn-ne-rabotaet.ru/mcp/"
+  },
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "none",
+  "capability_tags": [
+    "privacy",
+    "research"
+  ],
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "telemetry_opt_in": false
+}
