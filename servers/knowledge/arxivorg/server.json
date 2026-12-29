@@ -1,0 +1,40 @@
+{
+  "slug": "arxivorg",
+  "name": "Arxivorg Russian Journal Finder",
+  "category": "knowledge",
+  "description": "Look up scholarly journals and publication requirements, compare journals and check grant deadlines in a Russian-language directory.",
+  "homepage_url": "https://arxivorg.ru/mcp/",
+  "repository_url": "",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "find_journal",
+    "check_journal",
+    "compare_journals",
+    "publication_requirements",
+    "find_grants",
+    "get_grant",
+    "grant_deadlines",
+    "find_conferences",
+    "list_article_collections",
+    "get_article_collection",
+    "search_preprints"
+  ],
+  "license": "Hosted service, no software license asserted",
+  "provider": {
+    "name": "Arxivorg Russian Journal Finder",
+    "url": "https://arxivorg.ru/mcp/"
+  },
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "none",
+  "capability_tags": [
+    "research",
+    "knowledge-search"
+  ],
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "telemetry_opt_in": false
+}
