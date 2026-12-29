@@ -1,0 +1,29 @@
+{
+  "slug": "baby-store",
+  "name": "Koliaski Krovatki Baby Store",
+  "category": "data",
+  "description": "Find baby products by brand, price or weight. Select a stroller for a family scenario and compare two to five models by catalog ID.",
+  "homepage_url": "https://www.koliaski-krovatki.ru/mcp/",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_products",
+    "select_products",
+    "scenario_products",
+    "compare_products"
+  ],
+  "license": "Hosted service, no software license asserted",
+  "provider": {
+    "name": "Koliaski Krovatki Baby Store",
+    "url": "https://www.koliaski-krovatki.ru/mcp/"
+  },
+  "status": "active",
+  "deployment": "hosted",
+  "auth_method": "none",
+  "risk_capabilities": [
+    "external-network-access"
+  ],
+  "telemetry_opt_in": false,
+  "endpoint_url": "https://www.koliaski-krovatki.ru/mcp/api.php"
+}
