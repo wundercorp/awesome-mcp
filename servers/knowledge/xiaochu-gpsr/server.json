@@ -1,0 +1,27 @@
+{
+  "slug": "xiaochu-gpsr",
+  "name": "Xiaochu EU Product Compliance Check",
+  "category": "knowledge",
+  "description": "Read-only EU product compliance prechecks for GPSR listings and labels, official legal sources, Safety Gate alerts, EU representative document checklists and fee estimates. No login or file upload for public checks.",
+  "homepage_url": "https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck",
+  "package_url": "https://xiaochucompliance.com/mcp/combined",
+  "repository_url": "https://github.com/outsmall/gpsr-mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "assess_product_intake",
+    "get_product_categories",
+    "get_service_info",
+    "get_document_checklist",
+    "get_annual_budget",
+    "search_legal_sources",
+    "search_risk_cases"
+  ],
+  "license": "Proprietary hosted service; separate local CLI repository MIT",
+  "provider": {
+    "name": "Xiaochu Compliance",
+    "url": "https://xiaochucompliance.com/"
+  },
+  "status": "active"
+}
