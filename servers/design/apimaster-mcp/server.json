@@ -1,0 +1,37 @@
+{
+  "slug": "apimaster-mcp",
+  "name": "APIMaster MCP",
+  "category": "design",
+  "description": "List available models, generate images and videos, and retrieve video renders by task ID.",
+  "homepage_url": "https://apimaster.ai/mcp/setup",
+  "repository_url": "https://github.com/apimaster-ai/apimaster-mcp",
+  "endpoint_url": "https://apimaster.ai/mcp",
+  "transports": [
+    "streamable-http",
+    "stdio"
+  ],
+  "license": "MIT (local connector only)",
+  "provider": {
+    "name": "APIMaster",
+    "url": "https://apimaster.ai"
+  },
+  "status": "active",
+  "documentation_url": "https://apimaster.ai/docs/guides/apimaster-mcp",
+  "tools": [
+    "apimaster_list_models",
+    "apimaster_generate_image",
+    "apimaster_create_video",
+    "apimaster_get_video"
+  ],
+  "authentication": {
+    "stdio": {
+      "environment_variable": "APIMASTER_API_KEY"
+    },
+    "streamable-http": {
+      "methods": [
+        "OAuth"
+      ]
+    }
+  },
+  "requirements": "Hosted access requires APIMaster OAuth. Generation consumes credits and sends prompts to APIMaster. The separate local connector requires an API key and an explicit opt-in for generation."
+}
