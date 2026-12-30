@@ -1,0 +1,36 @@
+{
+  "slug": "libo-mcp",
+  "name": "Libo MCP",
+  "category": "data",
+  "description": "Cast a BaZi (Four Pillars), Zi Wei Dou Shu, Qi Men Dun Jia or Liu Yao chart in your AI client. Check true solar time, reopen a saved chart and ask Libo follow-up questions. Connect over Streamable HTTP with OAuth. Chart calculations are free after sign-in, subject to rate limits. Readings use your Libo quota. Readings may also use points.",
+  "homepage_url": "https://libokang.com/mcp/",
+  "repository_url": "https://github.com/AskKumptenchen/libo-mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "risk_capabilities": [
+    "external-network-access",
+    "production-write"
+  ],
+  "tools": [
+    "resolve_location_time",
+    "paipan_bazi",
+    "paipan_ziwei",
+    "paipan_qimen",
+    "paipan_liuyao",
+    "paipan_other",
+    "libo_archive",
+    "libo_my_bazi",
+    "libo_reading",
+    "libo_history",
+    "libo_account"
+  ],
+  "license": "Proprietary hosted service",
+  "provider": {
+    "name": "Libo",
+    "url": "https://libokang.com/"
+  },
+  "status": "active"
+}
