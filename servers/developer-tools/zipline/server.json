@@ -1,0 +1,18 @@
+{
+  "slug": "zipline",
+  "name": "Zipline",
+  "category": "developer-tools",
+  "description": "Hosted MCP for GitHub Actions jobs that run on Zipline's runners: list runs, read job logs, re-run jobs, cancel runs, and check costs and caches. Requires a Zipline account and OAuth sign-in through GitHub. Some tools change state.",
+  "homepage_url": "https://zipline.fast",
+  "documentation_url": "https://zipline.fast/docs/mcp",
+  "remote_endpoint_url": "https://zipline.fast/mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "license": "Proprietary (hosted service)",
+  "provider": {
+    "name": "Zipline",
+    "url": "https://zipline.fast"
+  },
+  "status": "active"
+}
