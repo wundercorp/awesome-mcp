@@ -1,0 +1,22 @@
+{
+  "slug": "ph-civic-data-mcp",
+  "name": "PH Civic Data",
+  "category": "data",
+  "description": "Look up Philippine geographic codes, census counts and public procurement records. Queries can reach external public data services.",
+  "homepage_url": "https://github.com/xmpuspus/ph-civic-data-mcp",
+  "repository_url": "https://github.com/xmpuspus/ph-civic-data-mcp",
+  "package_url": "https://pypi.org/project/ph-civic-data-mcp/",
+  "transports": [
+    "stdio"
+  ],
+  "tools": [
+    "resolve_ph_location",
+    "get_population_stats"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "Xavier Puspus",
+    "url": "https://github.com/xmpuspus"
+  },
+  "status": "active"
+}
