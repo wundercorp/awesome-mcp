@@ -1,0 +1,33 @@
+{
+  "slug": "liveapisec",
+  "name": "LiveAPISec",
+  "category": "security",
+  "description": "MCP server for the LiveAPISec Developer API: API security scans, findings, CI verdict, compliance mapping and certificates for AI agents. Read-only by default; write tools require scope and opt-in.",
+  "homepage_url": "https://liveapisec.com/docs#mcp",
+  "repository_url": "https://github.com/LiveApiSec/liveapisec-mcp",
+  "package_url": "https://pypi.org/project/liveapisec-mcp/",
+  "transports": [
+    "streamable-http",
+    "stdio"
+  ],
+  "tools": [
+    "whoami",
+    "list_projects",
+    "get_project",
+    "list_scans",
+    "get_scan",
+    "get_findings",
+    "get_verdict",
+    "get_compliance",
+    "get_certificate",
+    "start_scan",
+    "start_hacker_scan",
+    "ask"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "LiveAPISec",
+    "url": "https://liveapisec.com"
+  },
+  "status": "active"
+}
