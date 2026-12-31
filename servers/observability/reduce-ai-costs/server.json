@@ -1,0 +1,17 @@
+{
+  "slug": "reduce-ai-costs",
+  "name": "Reduce AI Costs",
+  "category": "observability",
+  "description": "Read-only local MCP server that inventories model calls in a configured project and compares token usage with Cheaper Inference rates. Pricing fetches a public catalog by default. A local snapshot enables offline comparisons.",
+  "homepage_url": "https://github.com/cheaper-inference/reduce-ai-costs/blob/main/docs/distribution.md#local-mcp-server",
+  "repository_url": "https://github.com/cheaper-inference/reduce-ai-costs",
+  "transports": ["stdio"],
+  "tools": ["analyze_ai_costs"],
+  "deployment": "local",
+  "auth_method": "none",
+  "capability_tags": ["filesystem", "finance", "metrics"],
+  "risk_capabilities": ["external-network-access"],
+  "license": "MIT",
+  "provider": {"name": "Cheaper Inference", "url": "https://github.com/cheaper-inference"},
+  "status": "active"
+}
