@@ -1,0 +1,17 @@
+{
+  "slug": "thejobsapi",
+  "name": "The Jobs API",
+  "category": "data",
+  "description": "Search job postings by title and location, retrieve job descriptions and compare country totals. Try the daily US sample without a key.",
+  "homepage_url": "https://thejobsapi.com/docs/mcp",
+  "repository_url": "https://github.com/thejobsapi/mcp-server",
+  "package_url": "https://github.com/thejobsapi/mcp-server/releases/tag/v1.1.0",
+  "transports": ["stdio"],
+  "tools": ["list_search_options", "search_jobs", "get_job", "job_stats", "suggest_cities"],
+  "license": "MIT",
+  "provider": {
+    "name": "The Jobs API",
+    "url": "https://thejobsapi.com"
+  },
+  "status": "active"
+}
