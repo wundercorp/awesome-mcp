@@ -1,0 +1,35 @@
+{
+  "slug": "shelf-travel",
+  "name": "Shelf Travel",
+  "category": "data",
+  "description": "Day-by-day travel itineraries for Korea (270 courses in 24 regions) and 21 other countries (650+ courses in 73 cities): stop times, transit estimates, cost breakdowns, official and booking links, duty-free rules for 17 countries and regions, and a shareable itinerary link builder. Hosted, free, read-only, no account or API key. Some booking links are affiliate links, marked in the response.",
+  "homepage_url": "https://tripshelf.pages.dev/connect/",
+  "repository_url": "https://github.com/CYSCYS14/seoulshelf-mcp",
+  "documentation_url": "https://tripshelf.pages.dev/connect/?lang=en",
+  "endpoint_url": "https://tripshelf.pages.dev/mcp/all",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "seoulshelf_search_courses",
+    "seoulshelf_get_course_detail",
+    "tripshelf_search_courses",
+    "tripshelf_get_course_detail",
+    "get_duty_free_rules",
+    "get_booking_links",
+    "build_itinerary_link"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "Shelfmaker",
+    "url": "https://github.com/CYSCYS14/seoulshelf-mcp"
+  },
+  "deployment": "hosted",
+  "auth_method": "none",
+  "capability_tags": [
+    "api-access",
+    "knowledge-search",
+    "research"
+  ],
+  "status": "active"
+}
