@@ -1,0 +1,36 @@
+{
+  "slug": "eis-ecm-drt-mcp",
+  "name": "EIS ECM DRT MCP",
+  "category": "data",
+  "description": "Fit equivalent circuit models and calculate distributions of relaxation times from individual or batched battery impedance spectra.",
+  "homepage_url": "https://github.com/ZidingWang/EIS-Analysis-mcp",
+  "repository_url": "https://github.com/ZidingWang/EIS-Analysis-mcp",
+  "package_url": "https://pypi.org/project/eis-ecm-drt-mcp/",
+  "transports": [
+    "stdio"
+  ],
+  "tools": [
+    "get_analysis_choices",
+    "validate_eis",
+    "fit_ecm",
+    "calculate_drt",
+    "analyze_eis_file",
+    "analyze_eis_batch"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "ZidingWang",
+    "url": "https://github.com/ZidingWang"
+  },
+  "deployment": "local",
+  "auth_method": "none",
+  "capability_tags": [
+    "research",
+    "filesystem",
+    "metrics"
+  ],
+  "risk_capabilities": [
+    "filesystem-write"
+  ],
+  "status": "active"
+}
