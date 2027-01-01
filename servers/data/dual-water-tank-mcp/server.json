@@ -1,0 +1,33 @@
+{
+  "slug": "dual-water-tank-mcp",
+  "name": "Dual Water Tank MCP",
+  "category": "data",
+  "description": "Fit a lithium-ion cell model to voltage–capacity curves and electrode open-circuit potentials to investigate battery aging.",
+  "homepage_url": "https://github.com/ZidingWang/LIB-dual-water-tank-aging-identification-mcp",
+  "repository_url": "https://github.com/ZidingWang/LIB-dual-water-tank-aging-identification-mcp",
+  "package_url": "https://pypi.org/project/dual-water-tank-mcp/",
+  "transports": [
+    "stdio"
+  ],
+  "tools": [
+    "preview_dual_water_tank_data",
+    "fit_dual_water_tank",
+    "batch_fit_dual_water_tank"
+  ],
+  "license": "Apache-2.0",
+  "provider": {
+    "name": "ZidingWang",
+    "url": "https://github.com/ZidingWang"
+  },
+  "deployment": "local",
+  "auth_method": "none",
+  "capability_tags": [
+    "research",
+    "filesystem",
+    "metrics"
+  ],
+  "risk_capabilities": [
+    "filesystem-write"
+  ],
+  "status": "active"
+}
