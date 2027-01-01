@@ -1,0 +1,25 @@
+{
+  "slug": "shiqu-mcp",
+  "name": "Shiqu MCP",
+  "description": "Discover trending tech products, rankings, and product details from Shiqu (shiqu.net); read-only tools need no token and OAuth-protected tools can draft and submit products.",
+  "status": "active",
+  "transports": [
+    "http"
+  ],
+  "license": "MIT",
+  "repository_url": "https://github.com/reenva/shiqu-MCP",
+  "tools": [
+    "list_top",
+    "get_product",
+    "search",
+    "draft_product",
+    "submit_product"
+  ],
+  "homepage_url": "https://www.shiqu.net/mcp",
+  "provider": {
+    "url": "https://www.shiqu.net",
+    "name": "Shiqu"
+  },
+  "category": "data",
+  "package_url": ""
+}
