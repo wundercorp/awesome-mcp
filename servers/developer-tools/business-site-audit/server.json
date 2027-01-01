@@ -1,0 +1,17 @@
+{
+  "slug": "business-site-audit",
+  "name": "Business Site Audit",
+  "category": "developer-tools",
+  "description": "Hosted, read-only check of one public page, its robots.txt and its sitemap for crawl and indexing problems, with a source URL and a fix for each finding. No account or key. Endpoint: https://audit-mcp.blacklabelbots.com/mcp",
+  "homepage_url": "https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp",
+  "repository_url": "https://github.com/mthburnsbarber-web/black-label-plugins",
+  "transports": [
+    "streamable-http"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "Black Label Tech",
+    "url": "https://blacklabeltec.com"
+  },
+  "status": "active"
+}
