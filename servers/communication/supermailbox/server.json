@@ -1,0 +1,22 @@
+{
+  "slug": "supermailbox",
+  "name": "SuperMailbox",
+  "category": "communication",
+  "description": "Search and read email across connected accounts, create drafts and send messages with permission.",
+  "homepage_url": "https://supermailbox.app/connect-chatgpt-email",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "search_emails",
+    "get_email",
+    "create_draft",
+    "send_email"
+  ],
+  "license": "Proprietary",
+  "provider": {
+    "name": "HARD TAB LLC",
+    "url": "https://supermailbox.app"
+  },
+  "status": "active"
+}
