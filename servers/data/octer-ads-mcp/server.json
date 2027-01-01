@@ -1,0 +1,20 @@
+{
+  "slug": "octer-ads-mcp",
+  "name": "OCTER Ads MCP",
+  "category": "data",
+  "description": "Compare ad spend and conversions across connected accounts, review Google Ads search terms and manage campaigns with separate write permission.",
+  "homepage_url": "https://ads-mcp.octer.ai/en/ads-mcp",
+  "endpoint_url": "https://ads-mcp.octer.ai/mcp",
+  "transports": ["streamable-http"],
+  "deployment": "hosted",
+  "auth_method": "oauth",
+  "capability_tags": ["api-access", "metrics"],
+  "risk_capabilities": ["external-network-access", "production-write", "financial-transactions"],
+  "tools": ["list_accounts", "get_performance", "get_google_ads_detail_report", "get_amazon_sp_performance"],
+  "license": "Proprietary",
+  "provider": {
+    "name": "OCTER",
+    "url": "https://octer.ai"
+  },
+  "status": "active"
+}
