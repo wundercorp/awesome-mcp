@@ -1,0 +1,29 @@
+{
+  "slug": "ishine-b2b-mcp",
+  "name": "iShine B2B MCP",
+  "category": "data",
+  "description": "B2B sourcing data for home-use IPL hair-removal and LED light-therapy devices: product specifications, MOQ, order terms, policies and certification scope, with keyless read-only tools plus vendor-keyed quoting tools.",
+  "homepage_url": "https://mcp.iplmanufacturer.com/",
+  "repository_url": "https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp",
+  "transports": [
+    "streamable-http"
+  ],
+  "tools": [
+    "list_products",
+    "get_product",
+    "get_order_terms",
+    "get_return_policy",
+    "get_certifications",
+    "get_company_profile",
+    "get_pricing_access_guide",
+    "check_application_status",
+    "get_custom_project_guide",
+    "get_factory_pricing",
+    "submit_pricing_application",
+    "submit_agent_feedback",
+    "submit_custom_project_brief",
+    "submit_mockup_revision"
+  ],
+  "license": "MIT",
+  "status": "active"
+}
