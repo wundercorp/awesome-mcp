@@ -1,0 +1,25 @@
+{
+  "slug": "public-data-desk",
+  "name": "Public Data Desk",
+  "category": "data",
+  "description": "Local MCP server that searches US federal contract opportunities, grants, awards, and CMS healthcare providers, with optional paid Apify data tools.",
+  "homepage_url": "https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp",
+  "repository_url": "https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp",
+  "package_url": "https://github.com/Git2TheChoppa/public-data-desk-examples/releases/download/public-data-mcp-v1.0.0/public-data-desk-mcp.mcpb",
+  "transports": [
+    "stdio"
+  ],
+  "tools": [
+    "search_federal_contracts_grants",
+    "search_healthcare_providers",
+    "list_paid_data_tools",
+    "run_paid_data_tool",
+    "get_data_run"
+  ],
+  "license": "MIT",
+  "provider": {
+    "name": "Public Data Desk",
+    "url": "https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp"
+  },
+  "status": "active"
+}
